@@ -349,7 +349,7 @@ Binding of Steel : 67631cc8a01451a448c90b7119aec8a6 : CoreBinding_C05_Uncommon_B
 ```
 
 ## LootListData
-This is a List of Pairs of EquipmentData and an int which decides the weight/change of said Equipment in that list. Adding/Removing a pair (called LootTicket) will let Equipment appear/disappear from selections, drafts, ... . Change the integer will change the chance at which certain Equipment Appears. **Should we put a dump somewhere about which LootList contains what?**.
+This is a List of Pairs of EquipmentData and an int which decides the weight/change of said Equipment in that list. Adding/Removing a pair (called LootTicket) will let Equipment appear/disappear from selections, drafts, ... . Change the integer will change the chance at which certain Equipment Appears.
 
 ```
 Event_Keymaker_KeyPile_LootList : b6552da65c585764ea38ee036eefbb18
