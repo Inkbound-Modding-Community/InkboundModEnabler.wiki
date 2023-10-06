@@ -21,7 +21,7 @@ IncludeAssets="runtime; build; native; contentfiles; analyzers; buildtransitive"
 
 ![grafik](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/assets/62178123/0c39a580-51e7-4e06-8087-031e54b72829)
 
-The $(InkboundInstallDir) in the screenshot is a custom variable that links to my Inkbound Directory. Just providing the absolute path works.
+This is in the .csproj file. The $(InkboundInstallDir) in the screenshot is a custom variable that links to my Inkbound Directory. Just providing the absolute path works.
 
 For each assembly you want to publicize add a PubliciseInputAssemblies tag.
 
@@ -60,8 +60,6 @@ The Target should work as is and shouldn't need any change
 </Reference>
 ```
 
-If the previously provided target is used, the path should work as is because $(SolutionDir) is automatically provided
-
 ### 5. Exclude the lib directory from any git repository. 
 
-The Game Assembly contain quite a big part of the game. Providing it on a public platform like GitHub might lead to problems which can be provided by just adding this to the .gitignore file.
+The Game Assemblies contain quite a big part of the game. Providing it on a public platform like GitHub might lead to problems, which can be avoided by just adding this to the .gitignore file.
