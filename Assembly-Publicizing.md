@@ -4,7 +4,7 @@ Assembly Publicizing creates a copy of the original assembly and changes all the
 
 ## Setting it up
 
-1. Install the Publicizer Package Aze.Publicise.MSBuild.Task
+### 1. Install the Publicizer Package Aze.Publicise.MSBuild.Task
 
 - Either use NuGet Package Manager to search for the package and install it
 
@@ -17,7 +17,7 @@ IncludeAssets="runtime; build; native; contentfiles; analyzers; buildtransitive"
 
 ![grafik](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/assets/62178123/8bcc9532-866d-422b-9641-7687d706f5e5)
 
-2. Add the task as a BeforeBuild event and add which assemblies you want to publicize.
+### 2. Add the task as a BeforeBuild event and add which assemblies you want to publicize.
 
 ![grafik](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/assets/62178123/0c39a580-51e7-4e06-8087-031e54b72829)
 
@@ -37,7 +37,7 @@ The Target should work as is and shouldn't need any change
 </Target>
 ```
 
-3. Allow Unsafe Code
+### 3. Allow Unsafe Code
 
 - Either you add the AllowUnsafeBlocks property to the .csproj file 
 
@@ -49,7 +49,7 @@ The Target should work as is and shouldn't need any change
 
 ![grafik](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/assets/62178123/78f985d8-8b8e-4c70-a032-65a6bbc3cec5)
 
-4. Remove the old reference and instead reference the new publicized Assembly
+### 4. Remove the old reference and instead reference the new publicized Assembly
 
 ![grafik](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/assets/62178123/2c926138-5c32-4129-a94c-10d974b47478)
 
@@ -62,4 +62,6 @@ The Target should work as is and shouldn't need any change
 
 If the previously provided target is used, the path should work as is because $(SolutionDir) is automatically provided
 
-5. Exclude the lib directory from any git repository. The Game Assembly contain quite a big part of the game. Providing it on a public platform like GitHub might lead to problems which can be provided by just adding this to the .gitignore file.
+### 5. Exclude the lib directory from any git repository. 
+
+The Game Assembly contain quite a big part of the game. Providing it on a public platform like GitHub might lead to problems which can be provided by just adding this to the .gitignore file.
