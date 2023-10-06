@@ -14,3 +14,6 @@ Right Click game in the library -> "Properties..." -> "Installed Files" -> "Brow
 
 ## Configuring mods
 BepInEx has a built-in method to provide options for plugins written for it. If a mod provides a config, a .cfg file with the mods name will be automatically created after starting the game once in the `Inkbound\BepInEx\config\` directory. The config file should normally include a description for each option.
+
+## Creating mods
+This category might grow in the future. For now, see [[Assembly Publicizing]] for information on that. For anything else ask on Discord.
