@@ -34,7 +34,8 @@ The Target should work as is and shouldn't need any change
 <Target Name="Publicise" AfterTargets="BeforeBuild;Clean" Inputs="@(PubliciseInputAssemblies)" Outputs="$(SolutionDir)lib\%(PubliciseInputAssemblies.FileName)_public.dll;$(SolutionDir)lib\%(PubliciseInputAssemblies.FileName)_public.hash">
     <MakeDir Directories="$(SolutionDir)lib/" />
     <Publicise InputAssemblies="@(PubliciseInputAssemblies)" OutputPath="$(SolutionDir)lib/" PubliciseCompilerGenerated="true" />`
-</Target>```
+</Target>
+```
 
 3. Allow Unsafe Code
 
@@ -56,7 +57,8 @@ The Target should work as is and shouldn't need any change
 <Reference Include="Assembly-CSharp">
     <HintPath>$(SolutionDir)lib\Assembly-CSharp_public.dll</HintPath>
     <Private>False</Private>
-</Reference>```
+</Reference>
+```
 
 If the previously provided target is used, the path should work as is because $(SolutionDir) is automatically provided
 
