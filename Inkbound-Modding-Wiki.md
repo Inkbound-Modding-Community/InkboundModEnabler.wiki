@@ -1,7 +1,7 @@
 ## List of known Mods
-- [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/): BepInEx modloader adjusted with the InkboundModEnabler. **Currently pretty much necessary to use any mods.**
-- [Force Offline](https://github.com/xADDBx/InkboundForceOffline/releases): A mod that can force the game to start in offline mode. It additionally keeps the game from reporting offline progress after reconnecting, which allows the usage of Gameplay affecting mods (and cheats?).
+- [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/): BepInEx modloader adjusted with the InkboundModEnabler. **Currently pretty much necessary to use any mods.** Now also offers Force Offline functionality.
 - [Remove Gleam](https://github.com/xADDBx/RemoveGleam/releases): As of writing this, there exists a bug that the quest button will shine occasionally even with all quests completed. This mod fixes that and optionally lets you disable it completely or ignore daily quests for it.
+- [UnityExplorer for Inkbound](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/releases/tag/UnityExplorer): A mod that helps mod developer by letting them inspect UI, Scene Hierarchy and more. Mod original from Sinai-Dev, ported for Inkbound.
 
 ## Installing mods
 Download [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/). Unzip it into the `Inkbound\` directory so that the path is something like `Inkbound\BepInEx\...`. Now you can install any other mod by dropping it into `Inkbound\BepInEx\plugins`
