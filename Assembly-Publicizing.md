@@ -19,11 +19,17 @@ For each assembly you want to publicize add a PubliciseInputAssemblies tag.
 The Target should work as is and shouldn't need any change
 
 `  <ItemGroup>`
+
 	`<PubliciseInputAssemblies Include="$(InkboundInstallDir)\Inkbound_Data\Managed\Assembly-CSharp.dll" />`
+
   `</ItemGroup>`
+
   `<Target Name="Publicise" AfterTargets="BeforeBuild;Clean" Inputs="@(PubliciseInputAssemblies)" Outputs="$(SolutionDir)lib\%(PubliciseInputAssemblies.FileName)_public.dll;$(SolutionDir)lib\%(PubliciseInputAssemblies.FileName)_public.hash">`
+
 	`<MakeDir Directories="$(SolutionDir)lib/" />`
+
     `<Publicise InputAssemblies="@(PubliciseInputAssemblies)" OutputPath="$(SolutionDir)lib/" PubliciseCompilerGenerated="true" />`
+
   `</Target>`
 
 3. Allow Unsafe Code
@@ -36,9 +42,13 @@ The Target should work as is and shouldn't need any change
 4. Remove the old reference and instead reference the new publicized Assembly
 ![grafik](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/assets/62178123/2c926138-5c32-4129-a94c-10d974b47478)
 `		<Reference Include="Assembly-CSharp">`
+
 			`<HintPath>$(SolutionDir)lib\Assembly-CSharp_public.dll</HintPath>`
+
 			`<Private>False</Private>`
+
 		`</Reference>`
+
 If the previously provided target is used, the path should work as is because $(SolutionDir) is automatically provided
 
 5. Exclude the lib directory from any git repository. The Game Assembly contain quite a big part of the game. Providing it on a public platform like GitHub might lead to problems which can be provided by just adding this to the .gitignore file.
