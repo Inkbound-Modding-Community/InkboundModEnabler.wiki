@@ -50,7 +50,7 @@ Using that file, the following Vestige will be added into the game:
 
 ![grafik](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/assets/62178123/42a16f34-65c6-44fa-a1d7-b96888f046c0)
 
-The name of the file is irrelevant as long as it has Vestige in its name. The icon path is relative to the root Custom Vestiges directory (later). The icon has to be in .png or .jpg format.
+The name of the file is irrelevant as long as it has Vestige in its name. The icon path is relative to the root Custom Vestiges directory. The icon has to be in .png or .jpg format.
 
 ## Settings
 - checkForCustomVestiges -> on by default; can be used to disable Custom Vestiges without deleting them
