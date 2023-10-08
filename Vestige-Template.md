@@ -52,6 +52,6 @@ Using that file, the following Vestige will be added into the game:
 
 The name of the file is irrelevant as long as it has Vestige in its name. The icon path is relative to the root Custom Vestiges directory. The icon has to be in .png or .jpg format.
 
-## Settings
+## Relevant BepInEx Plugin Settings
 - checkForCustomVestiges -> on by default; can be used to disable Custom Vestiges without deleting them
 - customVestigeRootDirectory -> can be used to adjust the root directory
