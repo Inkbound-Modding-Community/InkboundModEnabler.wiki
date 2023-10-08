@@ -52,6 +52,8 @@ Using that file, the following Vestige will be added into the game:
 
 The name of the file is irrelevant as long as it has Vestige in its name. The icon path is relative to the root Custom Vestiges directory. The icon has to be in .png or .jpg format.
 
+![grafik](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/assets/62178123/3d13243e-5a2a-433c-bb53-502b73081914)
+
 ## Relevant BepInEx Plugin Settings
 - checkForCustomVestiges -> on by default; can be used to disable Custom Vestiges without deleting them
 - customVestigeRootDirectory -> can be used to adjust the root directory
