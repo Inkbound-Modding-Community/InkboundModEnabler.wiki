@@ -16,10 +16,4 @@ Right Click game in the library -> "Properties..." -> "Installed Files" -> "Brow
 BepInEx has a built-in method to provide options for plugins written for it. If a mod provides a config, a .cfg file with the mods name will be automatically created after starting the game once in the `Inkbound\BepInEx\config\` directory. The config file should normally include a description for each option.
 
 ## Creating mods
-See [[Assembly Publicizing]] for information on that. 
-
-See [[Vestige Template]] for information on how to create new Vestiges by simply using a text file.
-
-Feel free to ask on Discord in case you encounter any problems or have questions.
-
-Do note that plugins will automatically force Offline mode in the game. This is to prevent synchronization issues and similar stuff from happening. If your changes solely affect the client (e.g. UI), reference the InkboundModEnabler Assembly and add the [CosmeticPlugin] attribute to your plugin class. When this attribute is attached to the Plugin Class, the system will now no longer force offline mode because of your mod.
+[[Developer Guide]]
