@@ -67,9 +67,8 @@ While limited, it is possible to modify base game Vestiges using the templates. 
 - Status Effects
 - Weight in everything lootlist
 
-It is not possible to:
+When modifying existing Vestiges using the template, it is not possible to:
 - Set weight to 0
 - Change weight in other loot lists
 - Change Icon
 - Change internal name or guid
-when modifying existing Vestiges using the template.
