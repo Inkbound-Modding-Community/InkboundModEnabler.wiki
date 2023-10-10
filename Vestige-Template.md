@@ -57,3 +57,19 @@ The name of the file is irrelevant as long as it has Vestige in its name. The ic
 ## Relevant BepInEx Plugin Settings
 - checkForCustomVestiges -> on by default; can be used to disable Custom Vestiges without deleting them
 - customVestigeRootDirectory -> can be used to adjust the root directory
+
+## Changing base game Vestiges
+While limited, it is possible to modify base game Vestiges using the templates. Just have either the internal name or the guid field match that of the base game Vestige. Once a match has been found it is possible to change:
+- Display Name
+- Description
+- Rarity
+- Stats
+- Status Effects
+- Weight in everything lootlist
+
+It is not possible to:
+- Set weight to 0
+- Change weight in other loot lists
+- Change Icon
+- Change internal name or guid
+when modifying existing Vestiges using the template.
