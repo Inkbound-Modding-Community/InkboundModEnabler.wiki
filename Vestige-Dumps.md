@@ -12,535 +12,535 @@ if (equipmentData?.Name == "Outlawed Works") {
 Beware that this list also contains Vestiges not used in the game! For a list of all Vestiges that are actually used, see the AllVestigeList LootListData. The dump is formatted in `DisplayName : GUID : UniqueName`. `@` means that the value was null.
 
 ```
-Chart of Stars : f53919580840d064da5bad77d33722c6 : Trinket_ForceS2BookSelection_Equip
-Kwill Charm : 5f2bbf02285ab5140b6a951d4ffe129b : Usable_StarterTeleport_Equip
-Incendiary Explosive : 958d57a13bdfeaa49a342601e007045d : Usable_FireGrenade_Uncommon
-Decrement Movement : afbc4a6bba8f1ce4e8f30a021361ab02 : DecrementMovement_Equip
-Increment Movement : 600ce64bfe4b8d3478b21154fa7deed5 : IncrementMovement_Usable_Equip
-Uncertain Missile : 81b62d9e53192f34cb1383d5088932f0 : Usable_DamageRandomTarget_Legendary
-Uncertain Missile : 0c57d71f03e5ce249a6bc63d26415c83 : Usable_DamageRandomTarget_Rare
-Kwill : 951717839f3bf6549997fb1547edc461 : PrologueKwill
-Tattered Uniform : efaf5fa1f895a9040892b7e5958dea92 : C01_StarterArmor
-Tattered Armor : 7db5a76e645222d46a12394bd1d5a8c2 : C02_StarterArmor
-Tattered Armor : 83fa3a970cd98d74292bde6c7e15db47 : C03_StarterArmor
-Weaver Cloak : e2bd111ab14edc74b92191e0e5ca5531 : C04_StarterArmor
-Weaver Cloak : 6a8852e8f4ee7a349adfc87587e812d4 : C05_StarterArmor
-Deep Space 9 : 037906998456d7447b337cd34b054fa2 : C06_StarterArmor
-Hair1 : 47a84734d744c954a9408c275db1c6b7 : HelmetHair001
-Hair2 : 79c2ecd3eec56af44a00b39451eca637 : HelmetHair002
-Hair3 : 038ef0ee69c44c740b1db101c2b8f2c3 : HelmetHair003
-Hair4 : b29be507b25acb2448f9504e13853b25 : HelmetHair004
-Hair5 : 592009ccd1352ea49a5229f51edc71bd : HelmetHair005
-Hair6 : 9af4fa36fa8a17e40b66ddcc24bb7021 : HelmetHair006
-Hair7 : acbd70e838c769040b2efb355677bd92 : HelmetHair007
-Hair8 : 03dd0dc9ae212a54abc9ed1df717470f : HelmetHair008
-Hair9 : 80f9ffee9bfcfa14ea7670a579d77090 : HelmetHair009
-Hair10 : 6be00de73bb309b4f9a52b156c4a33f3 : HelmetHair010
-Hair11 : 2e6be064ed761834dba71d487c5a6ba5 : HelmetHair011
-Hair12 : fc6928e12ada36c4e9f88b47a1f81a64 : HelmetHair012
-Hair13 : 3f7e2af79657c0043be429b3467ca90e : HelmetHair013
-Hair14 : c1bec798a24499b46bd881159fc95aad : HelmetHair014
-Hair15 : 1a6cc97ed4336f942b4482bc01e816b7 : HelmetHair015
-Hair16 : 1fa74825cb8ae8440b163b8d12327438 : HelmetHair016
-Hair17 : 6015a3484451b8349badd0e467d5ad8e : HelmetHair017
-Hair18 : fe8afc18a995e5d4d90538a0c5d585da : HelmetHair018
-Hair19 : aca258fa302248140a66fc2dccb133ba : HelmetHair019
-Hair20 : 0ce9c28a3e43633438f80aad7287deb5 : HelmetHair020
-Hair21 : f8d089bda38b7ed468dc1c80c0597be4 : HelmetHair021
-Hair22 : 4eae140a32b971849981d2ebac4e9287 : HelmetHair022
-Hair23 : 6b75c02b8f2f1b44b8c24f2d3c6fa727 : HelmetHair023
-Hair24 : f62e02e9e4f965140aeaa0c92735af54 : HelmetHair024
-Hair25 : 46eac0fb51754be4e828c05d75a87aa4 : HelmetHair025
-Hair26 : d2b57fc10eb089543bf4c3d1bee6613e : HelmetHair026
-Hair27 : 7afb1958b5110bc40b3424b4d5f5f18b : HelmetHair027
-Brain Tuna : de422c778bb82c14eb4ebfa219e582be : Fish_CostReductionPerTurn
-Oozing Jelly : dc0d721631145854ba2eda51983899ba : Fish_CritChanceAndPoison
-Lucky Horseshoe Crab : b38cbc69e867aba4a817ea9e3a5afcae : Fish_DodgeGainCrit
-Crimson Kwillfish : 33766fb308df9a14286f642f2a3bf5ca : Fish_ExtraDamage
-Prickly Puffer : c2810b48bb9df81438a20a0d311b3af5 : Fish_HexShatterOnBeingHit
-Bluespined Cod : c1743641bc795884782eec1d1a7bb8c1 : Fish_ManaPool
-Helmet Crab : ad690510283f28147ba09b872569ea74 : Fish_ShieldPerTurn
-Plated Key : 45a4d3b4c494afc4b9667d2e80dad97c : BasicKey
-Carver's Chisel : 9f82ce918b0b80b48b47580d660418aa : Chisel
-Fishing Pole : 887326888a40c914fb57101f3cd7bdd3 : FishingPole
-Jade Key : 5bb99fd715fc7584096010d337528832 : JadeKey
-Jade Key : 4a9a2664e9db33a4e9b77b66811757ec : MajesticVaultKey
-Gardener's Shears : 96d2142c14cb1fd43b012ac10304ac8b : Shears
-Health Potion : 4a7786ddd76c35447becd7f2688e1445 : SmallHealthPotion
-Mercurial Elixir : 5a98e174cda7f9044bfa7e793a297e8e : Potion_Common_Cooldown
-Flask of Inspiration : c6e4d16aadabe2b4da122e80bc00de45 : Potion_Common_CostReductionRandom
-Barrier Potion : d3160d3b15029e94c95785087073a911 : Potion_Common_Shield
-Elemental Ale : 2b8c1c643fc0e4243921f9a006e8e89e : Potion_Epic_FrostbiteBurn
-Bloodthirst Blend : 3ac7197c5125aba4790b54379b1e1999 : Potion_Epic_HealOnBeingHit
-Heat Seeker Potion : 6210bb1578a5ce747bb831527a1df675 : Potion_Epic_Marked
-Tempest Bottle : a97fda9e6128b0f4c97f324a0d019705 : Potion_Epic_Smite
-Genie in a Bottle : d667c769ea4c14f4b980ee104f252fdd : Potion_Legendary_Genie
-Flask of Serendipity : fe89128d4c26cad4babc35a29d503e6e : Potion_Rare_CostReductionAll
-Potion of Wisps : 8878270553a3c9b4084e2ced22d59381 : Potion_Rare_Evasive
-Unstable Brew : 0b1e99f3b0bf63647ae08aed3eca5ced : Potion_Rare_PowerIntoDamageReduction
-Vengeful Infusion : 6dfe059a103bb80468b0597d96b8a822 : Potion_Rare_ShieldSpikes
-Disintegration Oil : ea3927892849ec74b837d8e73edde417 : Potion_Uncommon_HexShatter
-Potion of Power : 857ddcb0d2297664bb5c2c9889f891ca : Potion_Uncommon_Power
-Worn Millstone : c7a4d81036835cc4cbb0981cd6ffb69b : VestigeAll_Common_UndroppableDoesNothing_Equip
-All Will's Barred : 2d5d1f8c327d3604cb71cb4253d420cf : VestigeAll_Rare_GoldOnMana_Equip
-Inkbound Renewal : cf043e4342261ec4987a9a14c9393c3d : VestigeAll_HealOnHitting_Equip
-Elemental Materializer : 5c7cd75d16d8a23438ae621d753e2c2f : VestigeAll_Rare_MagicOnKill_Equip
-Rolling Stone Charm : 2f8d766159d29c147852ef6c23a6f5a0 : VestigeAll_MoreDamageEachAction_Equip
-Reactive Pauldrons : 14f2660b29427db45941aba1b5c0ec94 : VestigeAll_Epic_ReactivePauldrons_Equip
-Lazarus' Wheel of Elements : c50fee26f8b90504a899f3e54e71e608 : VestigeAll_WheelofElements_Equip
-Pheonix Flames : 3c02ed34973fae54c902a8c80070f985 : VestigeC01_PheonixFlames_Equip
-Laid Rope : 81ac8f69080200c42a5f9356a7efaa81 : VestigeC04_LaidRope_Equip
-Living Strands : 7fa3ca673304de14cb0515ae2411d43f : VestigeC04_LivingStrands_Equip
-Squeezing Threads : 7b7953b9d2bbd18478fc3d4797b59b27 : VestigeC04_SqueezingThreads_Equip
-Kinetic Converter : b3b31eb446b5efc45abba3f86cfbd010 : VestigeC05_KineticConversion_Equip
-Sacred Sunderer : b148d2a1d1c320a49b008159e3d7c994 : VestigeAll_Epic_SmiteDamage_Equip
-Port-a-Hole : d06a69755ae5ecd4986dc1bb5e251d4f : VestigeAll_Uncommon_Teleport_Equip
-Mossed Spyglass : 59d24eec3f86ec1439e47356ca482c79 : VestigeAll_Common_AddMarked_Equip
-Brambled Dolos : d68e970bb70175b46b5af52b3b4d97ce : VestigeAll_Common_BleedOnBeingHit_Equip
-Braced Belt : 3412d762d1616434aa33965dac59ce7d : VestigeAll_Common_Braced_Equip
-Decayed Binding : 35fb25bc8ec8afa4298972efa2dbf567 : VestigeAll_Common_BuffThenDebuff_Equip
-Burnital Gauntlets : 5383598ee5df21f4799f57cfddd6f88f : VestigeAll_Common_BurnOnBeingHit_Equip
-Liar's Dice : 9d6cd8f7710087943a7e1bac484decb9 : VestigeAll_Common_ChanceAP_Equip
-Voice of Fortunes : 1b8e00cf40bdf6946b1f0258db3459c9 : VestigeAll_Common_ChanceMana_Equip
-Unstable Effigy : a07f2fb8fd27c43439e70fde2a02cd72 : VestigeAll_Common_DamageOnOrb_Equip
-Elusive Whisper : f486e7b98627e9740beb39ce4f4442f6 : VestigeAll_Common_Evasive_Equip
-Frosted Halfcharm : 2bada71abe6d461498509db4dd45290e : VestigeAll_Common_FrostbiteOnStart_Equip
-Whittling Mitts : afed42fe73fdda7408f8c622b342fd3f : VestigeAll_Common_FrostbiteOnTurn_Equip
-Coin of Shadow : 37986c89277d5f342a7bd69a88de15d9 : VestigeAll_Common_KwillingOnCombat_Equip
-Tarnished Treasure : c48a13bd90d0693418ee6989f8bf5a5b : VestigeAll_Common_MagicalOnCD_Equip
-Future-Willer : b9b2a298686d4704f9977d376c00b6e8 : VestigeAll_Common_ManaOnFirstTurn_Equip
-Training Weights : 1581838bcca9c2f4887b0f05809960dc : VestigeAll_Common_PhysicalOnCombatEnd_Equip
-Stationgrade Klaxon : d6f136d40c671a24191896904980cb14 : VestigeAll_Common_PhysicalOnTurn_Equip
-Poison Thorn : bb88feae36afbf540b0ee68995f71fa5 : VestigeAll_Common_Poisonous_Equip
-Silenced Metronome : c110fdba93ce7914f8098f84cb168fc1 : VestigeAll_Common_QuietMetronome_Equip
-Cultivated Harmonies : 620decb0c460707438b62437e823281d : VestigeAll_Common_RandomAbilityDiscount_Equip
-Frozen Finger : 8e9afbc434204ff4e855210aa1d0048d : VestigeAll_Common_RandomCDDiscount_Equip
-Scattered Samples : 5c0af374e5ac055429040897d50a23ba : VestigeAll_Common_ShatteredWillOnCrit_Equip
-The Lion's Share : 2634364e7b78a4842b64642822413453 : VestigeAll_Common_ShatteredWillOnDeath_Equip
-Misting Bells : d6fb4df17a24e244b8952598e0952fe4 : VestigeAll_Common_ShieldOnOrb_Equip
-Rosy Thorn : 4f0ad80bb415dac4384859f0e40a0b93 : VestigeAll_Common_Spiked_Equip
-Stroke of Genius : 4c59d99eb4680264b8c2f5e46b9d88c7 : VestigeAll_Common_StartingMP_Equip
-Steady Tortoise : da8a024a88be3454a946ffd98ae79b37 : VestigeAll_Common_SteadyTortoise_Equip
-KG's Cage : dd4777c92edf994418b7e401abe72193 : VestigeAll_Common_StunRandom_Equip
-Verdant Seed : c58dc352acf2bc5418d9a3c3ba8d4a83 : VestigeAll_Common_VerdantSeed_Equip
-Inkneedle Compass : 2df9a425bc5c91c45b6501463326b9cf : VestigeAll_Common_CritChanceDamage_Equip
-Outlawed Works : fcf033ff307ae924c81a993faed02520 : VestigeAll_Common_MagicDamage_Equip
-Misery's Whip : d85530ca705de064f99dab882037d332 : VestigeAll_Uncommon_BleedOnHit_Equip
-The Orbulucum : 63a10946120ba2a4f825101081932cb7 : VestigeAll_Uncommon_BuffOnOrb_Equip
-Bead of Flame : 7cffa2aae7b00e648b5006a3541e0164 : VestigeAll_Uncommon_BurnOnOrb_Equip
-Swift Hare : 1052f35aa38a78647a458022b9a7b93d : VestigeAll_Uncommon_ChanceCD_Equip
-Shining Circlet : ddf7fafa3b6e25e4cbb1fdd22f88a3cd : VestigeAll_Uncommon_CooldownOnOrb_Equip
-Boiling Muck : 046a7baa30a943c4e96aeb73e4d099f0 : VestigeAll_Uncommon_CritCD_Equip
-Twin Fangs : 3766495f7fe3f2a48aff33a6798a3832 : VestigeAll_Uncommon_CritChanceBuild_Equip
-Braided Acacia : 1862236e1726e7d449d10e0cfdd1d017 : VestigeAll_Uncommon_DamageOnBeingHit_Equip
-Shadow Shroud : 1fdee2f69bcc012468fdc9b759f0082f : VestigeAll_Uncommon_DamageOnDodge_Equip
-Unstable Circuitry : eafb4aca56cac1245bba991090783ee5 : VestigeAll_Uncommon_DamageOnShield_Equip
-Tracker’s Cleats : 2e66223acc8ea12468dc4e46dcd6289d : VestigeAll_Uncommon_DodgeOnMove_Equip
-Flamey-o : b431d8eb2ee0be241a7022fa5092f310 : VestigeAll_Uncommon_Flameo_Equip
-Gossamer Dream : ac47d60f810bfc3478f2346b2ab75312 : VestigeAll_Uncommon_FragileMP_Equip
-Frozen Heart : 317fca465df18be42a4947c47912d8d1 : VestigeAll_Uncommon_FrostbiteOnBeingHit_Equip
-Bead of Ice : 0870cdae524c52349befdbd99ca67946 : VestigeAll_Uncommon_FrostbiteOnOrb_Equip
-Golden Egg : 02bd2b8f40ae23a4ebfdd48df7220fc3 : VestigeAll_Uncommon_GoldOnBeingHit_Equip
-Cheesecards : 4d88caab465a71f48b63ea23503b8cab : VestigeAll_Uncommon_GoldOnCrit_Equip
-Whispered Invitation : 076c7eb3825888048abd9fae4d077abe : VestigeAll_Uncommon_HealOnDodge_Equip
-Tiny Heartstone : 4e9f906ce323cf24fb1666c3ddd8433e : VestigeAll_Uncommon_HealOnTurn_Equip
-Harmonizing Whistle  : e48ec7d37c5e94047a40523a589e4a0b : VestigeAll_Uncommon_MagicAndPhysical_Equip
-Parsimonious Power Source : 74811e2bf579a9349a27a750ec6474e1 : VestigeAll_Uncommon_ManaIfZeroPower_Equip
-Shadowbook : c81eaa53b1653b44f9a0a97687d4805f : VestigeAll_Uncommon_ManaOnCombatStart_Equip
-Seatrickle : f42453786c0308e4fb120109806c1b97 : VestigeAll_Uncommon_ManaOnEnemyDeath_Equip
-Herald's Sandals : b7b23d17c91264a48872902ce664ce94 : VestigeAll_Uncommon_MoveCDs_Equip
-Deceitful Runes : b199c861544abe643a021535232fd1c5 : VestigeAll_Uncommon_OnHitHex_Equip
-Shattered Crown : 67c5fb440a1176a42b08cd24d98b516f : VestigeAll_Uncommon_OnHitShatter_Equip
-Powder Monkey’s Stockpile : 2f0c1a4f8eb58ec458de7df98a8432ae : VestigeAll_Uncommon_PhysicalOnCD_Equip
-Vowmark : 965aa427b72ab5c448b5744241315e8d : VestigeAll_Uncommon_PhysicalOnHealthMax_Equip
-Survivor Bonsai : 0599fe8456a264d4a9c591a0b5092d5c : VestigeAll_Uncommon_PhysicalOnHPLost_Equip
-Softened Wispit : 329b1727c08afda42ba4c87a23a9dea3 : VestigeAll_Uncommon_PhysicalOnTurn_Equip
-Traitor's Dagger : 176326ab20869e4479ce7ac060034e22 : VestigeAll_Uncommon_PoisonOnCrit_Equip
-Bead of Ivy : db6a0252d5dc4834192a8a33e8a4f2a3 : VestigeAll_Uncommon_PoisonOnOrb_Equip
-Alchemist's Toolbelt : 3c0c128d1dab0334a88b41e553ad9d1d : VestigeAll_Uncommon_PotionOnEnd_Equip
-Counterassistance : 2a061dab43fbacd4ea1c972c905e70cb : VestigeAll_Uncommon_PreciseOnDodge_Equip
-Stonemind : 79f721918139a644f8282d1ae36d749a : VestigeAll_Uncommon_RecursiveRing_Equip
-Fleece of Gold : 96287f0c75d156d4f8ff99cb545a97aa : VestigeAll_Uncommon_ShieldBonusOnShield_Equip
-Pulsar Belt : 807e6fc2d4f240c4e94f1229c57fb5d5 : VestigeAll_Uncommon_ShieldDamage_Equip
-Steel-brella : c8ec020481491ef419229ccdc2f1be95 : VestigeAll_Uncommon_ShieldPhysical_Equip
-Cloak of the Conspirator : 08abee62f7063e74eab5bc7cb2a3975c : VestigeAll_Uncommon_SneakAttack_Equip
-Bead of Metal : b5143ab26afd738409781122eb0fd3d2 : VestigeAll_Uncommon_SpikedOnOrb_Equip
-Barbed Bones : a9b3fc88e0234cd4d83287d57b3da5f9 : VestigeAll_Uncommon_SpikedOnStart_Equip
-Rotting Calzone : 0176224c0e3159e4e9e0419961d9ade3 : VestigeAll_Uncommon_StunOnOrb_Equip
-Uelima's Whetstone : 603a81cb55f5506499009166f67f5785 : VestigeAll_Uncommon_UelimasWhetstone
-Verdant Sprout : 02e0f6d1d5a673145a8955ce96033f81 : VestigeAll_Uncommon_VerdantSprout_Equip
-Worm Trophy : 35d9facd3cf06b942a3d2a279e507f49 : VestigeC01_Uncommon_HeatStarter_Equip
-Shuriken Pouch : 4da81b57540c80e45b2b925a2b6cf624 : VestigeC02_Uncommon_ShurikenPouch_Equip
-Scrying Table : eff0092ccc63f764f8512d87d7b89841 : VestigeC03_Uncommon_PsionicCharge_Equip
-Laid Rope : 82084fc19cb8dee4482685ffd9af82bb : VestigeC04_Uncommon_ThreadShield_Equip
-Ruhnstone Sled : d3bb933953d7c3545977414a7f33e0a4 : VestigeC05_Uncommon_MomentumPerTurn_Equip
-DARVe Replicator : 52f81a7fd8df93d41aeba508300a33e3 : VestigeC07_Uncommon_DronePerTurn_Equip
-Burden of Wisdom : a1d1b2fc72668944eb2618f84fb69d92 : VestigeAll_Uncommon_CostlyMana_Equip
-Kwill Charm : e5bb7ac0c102ee5449be33e716eec459 : VestigeAll_Uncommon_HeartCharm_Equip
-Kwilling Catcher : 174fb525c72dfa140b0e14fdaa29fbbc : VestigeAll_Uncommon_MoreKwillings_Equip
-Token of Regret : 941ab1165f8a29e4d9606b78a2280643 : VestigeAll_Uncommon_TokenOfRegret_Equip
-Spear of the Gods : 3a255223936a4ea4e8f97b253e19d149 : VestigeAll_Uncommon_WalkingBoots_Equip
-Scorched Request : cb9d9c3c42a682242a92df2ffd24a467 : VestigeAll_Rare_APFirstCast_Equip
-Pocketwatch of Alacrity : 31f508fa9a99eb74ab21f307d4af5e79 : VestigeAll_Rare_APOnCombatEnd_Equip
-Chalice of Champions : 9af2ebbafb5f29d4da0ef181490bc929 : VestigeAll_Rare_APOnConsume_Equip
-Golden Sails : c2d3932aafc96824db0f5a5c2de61fb7 : VestigeAll_Rare_APOnMaxHealth_Equip
-Pressurization Tank : 6e3327451dd13884eab379ba3b437333 : VestigeAll_Rare_BuffOnHealth_Equip
-Frostfire Ember : 19ee12617a9c9ad48b210a3f9dd09f58 : VestigeAll_Rare_BurnOnFrostbite_Equip
-Acknowledgement of Exemption : 79efaf2550239a84fa37c2dc0bd103c9 : VestigeAll_Rare_CDFirstTurn_Equip
-Blooming Uhn : e09f940f65e96524f89db1abb114173e : VestigeAll_Rare_ChanceDamage_Equip
-Study of Windsong : 6142c6626a3426240bfc3aa8b8b7246c : VestigeAll_Rare_ChanceMarked_Equip
-Shocking Corecap : e5af4c1e44cc5f84f9c3ff434a5b13f9 : VestigeAll_Rare_CritToStun_Equip
-Fryjda's Mistake : f6ace5e2588565542a84ff6b757f6d5b : VestigeAll_Rare_DamageOrb_Equip
-Thantalope's Tuft : a6471650ca8657f4cbe36c7affbc07d3 : VestigeAll_Rare_DiscountsOnDodge_Equip
-Primeval Clay : ceb1860fc0171134eb5d39afc8b09b22 : VestigeAll_Rare_DoubleFirstTurn_Equip
-Ermong's Egg : a9635340482f4044f9f8229ff39d7599 : VestigeAll_Rare_ErmongsEgg_Equip
-Flaming Fist : 9a23f67cf962a2f4aa134b9bba95c06a : VestigeAll_Rare_FireOnHit_Equip
-Stoneblossom : 2fef5864494bebf4d938ece76377d24b : VestigeAll_Rare_GarnetKeystone_Equip
-Glass Cannon : 0c3cab4e09a0af042a66606ee19796f2 : VestigeAll_Rare_GlassCannon_Equip
-Nydas' Golden Touch : 2b141795e58b9fc4f81fb1d1e1501789 : VestigeAll_Rare_GoldOnConsume_Equip
-Box of Truffles : 0b3e4d794d6cd4d48ae3c99733aca510 : VestigeAll_Rare_GoldOnEnemyDeath_Equip
-Pendant of the Weaver : 15d5ab190be44774b8eb295dcd98d2a3 : VestigeAll_Rare_GrenalasPendant_Equip
-Faulty Flask : 40c8d13981e416146b78608c498af2a5 : VestigeAll_Rare_HealOnBeingHit_Equip
-Teeth on a String : 5d3701bb76545b2458ddb2985cbf0b15 : VestigeAll_Rare_HealOnEnemyDeath_Equip
-Health Stimulant : 69fe0c650ff6c8f40a28f6d98cdeed8a : VestigeAll_Rare_HealOnHit_Equip
-Scalding Halfcharm : 307af91f7f0b8f14cbdf95f7e008794b : VestigeAll_Rare_InspirationOfFlame_Equip
-Heavenly Eclipse : 27f5dfa6be221174a889ea548d7f1ec5 : VestigeAll_Rare_MagicAndPhysical_Equip
-All Will's Barred : f55014adfd340ed48962ffdc429309ff : VestigeAll_Rare_ManaOnCrit_Equip
-Ringleader’s Hat : a4defb65e593e9947adf00c4e23cf378 : VestigeAll_Rare_ManaOnShieldDeplete_Equip
-Death's Scythe : 96fb121c6b95d024e8967931c5f3ec54 : VestigeAll_Rare_MaxHPOnKill_Equip
-Mobius Vine : f51e859c2217d014fa6c45087a6ab210 : VestigeAll_Rare_MaxHPPerCombat_Equip
-Amulet of Floral Transposition : dd2f8089f3be62343aa6df1a4524e866 : VestigeAll_Rare_OnDodgeBoost_Equip
-Uhnic Charge : b5b2a2958082e2041b290e46e434bf09 : VestigeAll_Rare_OrbBuff_Equip
-Bounty Hunter's Pistol : 92d18e8c9c4e1ea4aa521fcb8ea0e0f7 : VestigeAll_Rare_Overkill_Equip
-Harbinger's Trophy : 3b8e97e8957dc20408945133679d05a0 : VestigeAll_Rare_PhysicalOnOverkill_Equip
-Inkley Map : 22a8330ac29408346af8524fe4c5828e : VestigeAll_Rare_PowerPerMana_Equip
-Stone Pitchpipe : 1f09e2abca8ccb046a2a643c6db4a8e7 : VestigeAll_Rare_RandomAbilityDiscount_Equip
-Counselor's Ledger : 25660642554ca1647b1906c6b5e6eb09 : VestigeAll_Rare_ReductionOnUse_Equip
-Withered Tracks : bc2bd918cf57fc14bb6e67916e3a2746 : VestigeAll_Rare_RootImmune_Equip
-Defense Matrix : d5c7fcb996203d741be51db24b005e44 : VestigeAll_Rare_ShieldOnHealthHalf_Equip
-Hammer of the Broken Rail : 70cbf2050746e314fa30060e3c6e5cab : VestigeAll_Rare_ShieldOnHit_Equip
-Thunderstruck Bell : 47068eec6d6e05a419a5aee4b9429682 : VestigeAll_Rare_ShockedOnTurnStart_Equip
-Mossmother’s Embrace : 176d7157d9f687946bd1eadf0b96c64a : VestigeAll_Rare_Slippery_Equip
-The Tempest's Wrath : edc487e4ecaca1148aee6ed773c21e23 : VestigeAll_Rare_SmiteAll_Equip
-Malfunctioning Multitool : 83f557c0c0720ef459d7c66920fe5101 : VestigeAll_Rare_SmiteOnCrit_Equip
-Swindler's Getaway : e1a8306d10001bf448c3d0aae8006b6e : VestigeAll_Rare_SpikedPerDodge_Equip
-Frozen Statue : 03dde1f511883764fb837d88050a314e : VestigeAll_Rare_StunOnFrostbite_Equip
-Unearthed Relic : 1bf56caf51247f2438ba500d1d15f6f4 : VestigeAll_Rare_UnearthedRelic_Equip
-Verdant Blossom : f4b95859744b9ae4d9735040d14919b7 : VestigeAll_Rare_VerdantSeedling_Equip
-Wit’s Bloodboiler : 3dbdd8d2760537842b98f60ff2938178 : VestigeAll_Rare_VigorOnBleed_Equip
-Miner's Gloves : 418d745809cee0844acfb16ec3d9a651 : VestigeC01_Rare_MinerGloves_Equip
-Retractokin : 8f6db8eef05f8b64b84fe06ac96970a9 : VestigeC02_Rare_LeftoverShuriken_Equip
-Chilling Presence : 7523431243c501f429f59ea4273f06c4 : VestigeC03_Rare_FrostAura_Equip
-Faded Mandala : b947497a99967ca41bfe7ad531db7bec : VestigeC04_PassiveWeaving_Equip
-Stonecutter’s Tools : 39df933270821504681938d6403e5805 : VestigeC05_Rare_MomentumStart_Equip
+Chart of Stars : S5Rh376L : Trinket_ForceS2BookSelection_Equip
+Kwill Charm : jaDnKRBU : Usable_StarterTeleport_Equip
+Incendiary Explosive : j23dQ8fb : Usable_FireGrenade_Uncommon
+Decrement Movement : gfI4nD0P : DecrementMovement_Equip
+Increment Movement : s61qOw3F : IncrementMovement_Usable_Equip
+Uncertain Missile : mkcfl0GD : Usable_DamageRandomTarget_Legendary
+Uncertain Missile : j1a5j5C8 : Usable_DamageRandomTarget_Rare
+Kwill : V5CSmqLL : PrologueKwill
+Tattered Uniform : tItceSah : C01_StarterArmor
+Tattered Armor : MlLVMJVj : C02_StarterArmor
+Tattered Armor : aMFs0Rqb : C03_StarterArmor
+Weaver Cloak : cEfhALDV : C04_StarterArmor
+Weaver Cloak : ISFu6FVT : C05_StarterArmor
+Deep Space 9 : RjTfaNEd : C06_StarterArmor
+Hair1 : DPc0RRdK : HelmetHair001
+Hair2 : 8uWj7m7h : HelmetHair002
+Hair3 : CDLTo4sG : HelmetHair003
+Hair4 : zPDFNlHA : HelmetHair004
+Hair5 : m66Yz6r0 : HelmetHair005
+Hair6 : vlslfLbW : HelmetHair006
+Hair7 : 0xOrO97D : HelmetHair007
+Hair8 : pFSsOAKp : HelmetHair008
+Hair9 : s8KKsBAE : HelmetHair009
+Hair10 : 3nvCm55E : HelmetHair010
+Hair11 : S42NtxRA : HelmetHair011
+Hair12 : h0SKMzQg : HelmetHair012
+Hair13 : aSBdIMPY : HelmetHair013
+Hair14 : C2tfXJPg : HelmetHair014
+Hair15 : BjIJby9H : HelmetHair015
+Hair16 : npKAA4sn : HelmetHair016
+Hair17 : YORSVlta : HelmetHair017
+Hair18 : INJyGxw1 : HelmetHair018
+Hair19 : 52dLzLf9 : HelmetHair019
+Hair20 : yRIBHrsy : HelmetHair020
+Hair21 : zu5yEO05 : HelmetHair021
+Hair22 : lP0z7MvM : HelmetHair022
+Hair23 : RReQ303o : HelmetHair023
+Hair24 : KUBGw5ha : HelmetHair024
+Hair25 : NyDH3d1o : HelmetHair025
+Hair26 : FPXc1xK7 : HelmetHair026
+Hair27 : FWult6QA : HelmetHair027
+Brain Tuna : xNzBAlc0 : Fish_CostReductionPerTurn
+Oozing Jelly : PkRuSD7h : Fish_CritChanceAndPoison
+Lucky Horseshoe Crab : IpuovIdO : Fish_DodgeGainCrit
+Crimson Kwillfish : OKg3QYHf : Fish_ExtraDamage
+Prickly Puffer : fwowJYDo : Fish_HexShatterOnBeingHit
+Bluespined Cod : cXV08z1t : Fish_ManaPool
+Helmet Crab : 2VpmWcBn : Fish_ShieldPerTurn
+Plated Key : wQDeIGWw : BasicKey
+Carver's Chisel : byLnfWRQ : Chisel
+Fishing Pole : YSKhNXWQ : FishingPole
+Jade Key : o3bfjObG : JadeKey
+Jade Key : hwyYMjVE : MajesticVaultKey
+Gardener's Shears : 6Hbxqn5J : Shears
+Health Potion : 7mIWsUwG : SmallHealthPotion
+Mercurial Elixir : rPbdWYxS : Potion_Common_Cooldown
+Flask of Inspiration : hawAOM2R : Potion_Common_CostReductionRandom
+Barrier Potion : tmxzKlFc : Potion_Common_Shield
+Elemental Ale : HRyJGapT : Potion_Epic_FrostbiteBurn
+Bloodthirst Blend : X6R1qDzl : Potion_Epic_HealOnBeingHit
+Heat Seeker Potion : 00KfyWM6 : Potion_Epic_Marked
+Tempest Bottle : LrtsESHx : Potion_Epic_Smite
+Genie in a Bottle : omH1VOru : Potion_Legendary_Genie
+Flask of Serendipity : TMenOoz8 : Potion_Rare_CostReductionAll
+Potion of Wisps : JyrF5oPp : Potion_Rare_Evasive
+Unstable Brew : IsMo6nl3 : Potion_Rare_PowerIntoDamageReduction
+Vengeful Infusion : GEFuNJof : Potion_Rare_ShieldSpikes
+Disintegration Oil : MvQbW9uc : Potion_Uncommon_HexShatter
+Potion of Power : PQ1m12h2 : Potion_Uncommon_Power
+Worn Millstone : SEpQUEvl : VestigeAll_Common_UndroppableDoesNothing_Equip
+All Will's Barred : hvqyHSNz : VestigeAll_Rare_GoldOnMana_Equip
+Inkbound Renewal : YcSjctIa : VestigeAll_HealOnHitting_Equip
+Elemental Materializer : Tkc9bMSM : VestigeAll_Rare_MagicOnKill_Equip
+Rolling Stone Charm : dnMDqgSW : VestigeAll_MoreDamageEachAction_Equip
+Reactive Pauldrons : NlYYpmmt : VestigeAll_Epic_ReactivePauldrons_Equip
+Lazarus' Wheel of Elements : wCnvMAg6 : VestigeAll_WheelofElements_Equip
+Pheonix Flames : ex0RK50A : VestigeC01_PheonixFlames_Equip
+Laid Rope : UeQK5YSe : VestigeC04_LaidRope_Equip
+Living Strands : rtyW6OPK : VestigeC04_LivingStrands_Equip
+Squeezing Threads : aTdnUrbu : VestigeC04_SqueezingThreads_Equip
+Kinetic Converter : lUyNUVAB : VestigeC05_KineticConversion_Equip
+Sacred Sunderer : x3dgsjUm : VestigeAll_Epic_SmiteDamage_Equip
+Port-a-Hole : 4zEnNlzf : VestigeAll_Uncommon_Teleport_Equip
+Mossed Spyglass : WkJrUloy : VestigeAll_Common_AddMarked_Equip
+Brambled Dolos : seqAsdb5 : VestigeAll_Common_BleedOnBeingHit_Equip
+Braced Belt : llrS43JD : VestigeAll_Common_Braced_Equip
+Decayed Binding : M9VkHg4L : VestigeAll_Common_BuffThenDebuff_Equip
+Burnital Gauntlets : huUveHv8 : VestigeAll_Common_BurnOnBeingHit_Equip
+Liar's Dice : VXyVpGsa : VestigeAll_Common_ChanceAP_Equip
+Voice of Fortunes : t619rjVI : VestigeAll_Common_ChanceMana_Equip
+Unstable Effigy : fQwjjKck : VestigeAll_Common_DamageOnOrb_Equip
+Elusive Whisper : 53kE8vsM : VestigeAll_Common_Evasive_Equip
+Frosted Halfcharm : 4lrGsBQz : VestigeAll_Common_FrostbiteOnStart_Equip
+Whittling Mitts : oBcPyRaz : VestigeAll_Common_FrostbiteOnTurn_Equip
+Coin of Shadow : omCvgYY7 : VestigeAll_Common_KwillingOnCombat_Equip
+Tarnished Treasure : 9YPlgRO0 : VestigeAll_Common_MagicalOnCD_Equip
+Future-Willer : mVboesFs : VestigeAll_Common_ManaOnFirstTurn_Equip
+Training Weights : SqjSovYc : VestigeAll_Common_PhysicalOnCombatEnd_Equip
+Stationgrade Klaxon : E0OohPl7 : VestigeAll_Common_PhysicalOnTurn_Equip
+Poison Thorn : C6yeNeHM : VestigeAll_Common_Poisonous_Equip
+Silenced Metronome : 5D3WTCWm : VestigeAll_Common_QuietMetronome_Equip
+Cultivated Harmonies : aNfQFBhq : VestigeAll_Common_RandomAbilityDiscount_Equip
+Frozen Finger : QcB3NNC8 : VestigeAll_Common_RandomCDDiscount_Equip
+Scattered Samples : 0RXbYOtR : VestigeAll_Common_ShatteredWillOnCrit_Equip
+The Lion's Share : fvbPYbSv : VestigeAll_Common_ShatteredWillOnDeath_Equip
+Misting Bells : 9GPJNgUr : VestigeAll_Common_ShieldOnOrb_Equip
+Rosy Thorn : OXOcUotL : VestigeAll_Common_Spiked_Equip
+Stroke of Genius : jMnAMKSS : VestigeAll_Common_StartingMP_Equip
+Steady Tortoise : BX8kseKq : VestigeAll_Common_SteadyTortoise_Equip
+KG's Cage : 7c9xjwst : VestigeAll_Common_StunRandom_Equip
+Verdant Seed : jK0w1eXy : VestigeAll_Common_VerdantSeed_Equip
+Inkneedle Compass : rTBXHJKn : VestigeAll_Common_CritChanceDamage_Equip
+Outlawed Works : CXaabukG : VestigeAll_Common_MagicDamage_Equip
+Misery's Whip : 9DQnCCjt : VestigeAll_Uncommon_BleedOnHit_Equip
+The Orbulucum : 7Ddxza2l : VestigeAll_Uncommon_BuffOnOrb_Equip
+Bead of Flame : QxHyljEK : VestigeAll_Uncommon_BurnOnOrb_Equip
+Swift Hare : 3DB3rS58 : VestigeAll_Uncommon_ChanceCD_Equip
+Shining Circlet : tDqbhkMf : VestigeAll_Uncommon_CooldownOnOrb_Equip
+Boiling Muck : x1cE9jUE : VestigeAll_Uncommon_CritCD_Equip
+Twin Fangs : 5Q9DTk9l : VestigeAll_Uncommon_CritChanceBuild_Equip
+Braided Acacia : 1daxEdaH : VestigeAll_Uncommon_DamageOnBeingHit_Equip
+Shadow Shroud : B3J9S8tF : VestigeAll_Uncommon_DamageOnDodge_Equip
+Unstable Circuitry : 4RBoqBIP : VestigeAll_Uncommon_DamageOnShield_Equip
+Tracker’s Cleats : 4Kz9jeRa : VestigeAll_Uncommon_DodgeOnMove_Equip
+Flamey-o : XkyrbLOy : VestigeAll_Uncommon_Flameo_Equip
+Gossamer Dream : Nb2bywzr : VestigeAll_Uncommon_FragileMP_Equip
+Frozen Heart : V8TddWa7 : VestigeAll_Uncommon_FrostbiteOnBeingHit_Equip
+Bead of Ice : p4KFem6b : VestigeAll_Uncommon_FrostbiteOnOrb_Equip
+Golden Egg : L2P8RJlq : VestigeAll_Uncommon_GoldOnBeingHit_Equip
+Cheesecards : TgrokX77 : VestigeAll_Uncommon_GoldOnCrit_Equip
+Whispered Invitation : SVa28qsr : VestigeAll_Uncommon_HealOnDodge_Equip
+Tiny Heartstone : Xb6UrNRk : VestigeAll_Uncommon_HealOnTurn_Equip
+Harmonizing Whistle  : y0TI07gw : VestigeAll_Uncommon_MagicAndPhysical_Equip
+Parsimonious Power Source : BABQB0cN : VestigeAll_Uncommon_ManaIfZeroPower_Equip
+Shadowbook : dfRnQmyI : VestigeAll_Uncommon_ManaOnCombatStart_Equip
+Seatrickle : TAMyVN7z : VestigeAll_Uncommon_ManaOnEnemyDeath_Equip
+Herald's Sandals : lsNP17jJ : VestigeAll_Uncommon_MoveCDs_Equip
+Deceitful Runes : wX2QCSto : VestigeAll_Uncommon_OnHitHex_Equip
+Shattered Crown : 9R0bWyYk : VestigeAll_Uncommon_OnHitShatter_Equip
+Powder Monkey’s Stockpile : frhfHqEX : VestigeAll_Uncommon_PhysicalOnCD_Equip
+Vowmark : pl89Gtok : VestigeAll_Uncommon_PhysicalOnHealthMax_Equip
+Survivor Bonsai : r78dXLbJ : VestigeAll_Uncommon_PhysicalOnHPLost_Equip
+Softened Wispit : TDA9pImy : VestigeAll_Uncommon_PhysicalOnTurn_Equip
+Traitor's Dagger : hKyB19Bc : VestigeAll_Uncommon_PoisonOnCrit_Equip
+Bead of Ivy : ygv9SdRw : VestigeAll_Uncommon_PoisonOnOrb_Equip
+Alchemist's Toolbelt : 78aKQQTA : VestigeAll_Uncommon_PotionOnEnd_Equip
+Counterassistance : KM9ugFCf : VestigeAll_Uncommon_PreciseOnDodge_Equip
+Stonemind : BDwRRqJH : VestigeAll_Uncommon_RecursiveRing_Equip
+Fleece of Gold : ucjNpejP : VestigeAll_Uncommon_ShieldBonusOnShield_Equip
+Pulsar Belt : VCmxOAsR : VestigeAll_Uncommon_ShieldDamage_Equip
+Steel-brella : bfo0rRlR : VestigeAll_Uncommon_ShieldPhysical_Equip
+Cloak of the Conspirator : DcadYWkD : VestigeAll_Uncommon_SneakAttack_Equip
+Bead of Metal : UBx00YY4 : VestigeAll_Uncommon_SpikedOnOrb_Equip
+Barbed Bones : WnDmM05p : VestigeAll_Uncommon_SpikedOnStart_Equip
+Rotting Calzone : SgjKTsSr : VestigeAll_Uncommon_StunOnOrb_Equip
+Uelima's Whetstone : jNpucWmJ : VestigeAll_Uncommon_UelimasWhetstone
+Verdant Sprout : JfPkgGPX : VestigeAll_Uncommon_VerdantSprout_Equip
+Worm Trophy : apyJX7Xf : VestigeC01_Uncommon_HeatStarter_Equip
+Shuriken Pouch : j906WCeU : VestigeC02_Uncommon_ShurikenPouch_Equip
+Scrying Table : txuYcNeK : VestigeC03_Uncommon_PsionicCharge_Equip
+Laid Rope : ONl074Bk : VestigeC04_Uncommon_ThreadShield_Equip
+Ruhnstone Sled : rtRBQNQH : VestigeC05_Uncommon_MomentumPerTurn_Equip
+DARVe Replicator : AXCN4RRW : VestigeC07_Uncommon_DronePerTurn_Equip
+Burden of Wisdom : 4SvApnPY : VestigeAll_Uncommon_CostlyMana_Equip
+Kwill Charm : Se5GTa3M : VestigeAll_Uncommon_HeartCharm_Equip
+Kwilling Catcher : VVpNyzfA : VestigeAll_Uncommon_MoreKwillings_Equip
+Token of Regret : Ir1sal6T : VestigeAll_Uncommon_TokenOfRegret_Equip
+Spear of the Gods : gdT5NT8E : VestigeAll_Uncommon_WalkingBoots_Equip
+Scorched Request : gOGu3o9j : VestigeAll_Rare_APFirstCast_Equip
+Pocketwatch of Alacrity : g02Sh8u2 : VestigeAll_Rare_APOnCombatEnd_Equip
+Chalice of Champions : XQWPesCP : VestigeAll_Rare_APOnConsume_Equip
+Golden Sails : B1l0d27L : VestigeAll_Rare_APOnMaxHealth_Equip
+Pressurization Tank : SgK5IfoP : VestigeAll_Rare_BuffOnHealth_Equip
+Frostfire Ember : 3VbwmRGg : VestigeAll_Rare_BurnOnFrostbite_Equip
+Acknowledgement of Exemption : MuwalM72 : VestigeAll_Rare_CDFirstTurn_Equip
+Blooming Uhn : gnnCXSKR : VestigeAll_Rare_ChanceDamage_Equip
+Study of Windsong : lc7lF8h4 : VestigeAll_Rare_ChanceMarked_Equip
+Shocking Corecap : ShhNHcmS : VestigeAll_Rare_CritToStun_Equip
+Fryjda's Mistake : 2cWS93q4 : VestigeAll_Rare_DamageOrb_Equip
+Thantalope's Tuft : RJCIRAVO : VestigeAll_Rare_DiscountsOnDodge_Equip
+Primeval Clay : noTts66p : VestigeAll_Rare_DoubleFirstTurn_Equip
+Ermong's Egg : f8Hpoo1Y : VestigeAll_Rare_ErmongsEgg_Equip
+Flaming Fist : 4jjlMb7m : VestigeAll_Rare_FireOnHit_Equip
+Stoneblossom : 3txqYKuy : VestigeAll_Rare_GarnetKeystone_Equip
+Glass Cannon : JNgK4pYA : VestigeAll_Rare_GlassCannon_Equip
+Nydas' Golden Touch : SkBvSdrP : VestigeAll_Rare_GoldOnConsume_Equip
+Box of Truffles : HBFq92RR : VestigeAll_Rare_GoldOnEnemyDeath_Equip
+Pendant of the Weaver : fvlR1uje : VestigeAll_Rare_GrenalasPendant_Equip
+Faulty Flask : flTIaRCU : VestigeAll_Rare_HealOnBeingHit_Equip
+Teeth on a String : 58HDdBo5 : VestigeAll_Rare_HealOnEnemyDeath_Equip
+Health Stimulant : jjazl9yh : VestigeAll_Rare_HealOnHit_Equip
+Scalding Halfcharm : kMzqX3Rh : VestigeAll_Rare_InspirationOfFlame_Equip
+Heavenly Eclipse : REFGlRMH : VestigeAll_Rare_MagicAndPhysical_Equip
+All Will's Barred : el8Hah8n : VestigeAll_Rare_ManaOnCrit_Equip
+Ringleader’s Hat : t3tp8Hwp : VestigeAll_Rare_ManaOnShieldDeplete_Equip
+Death's Scythe : Q580J5CJ : VestigeAll_Rare_MaxHPOnKill_Equip
+Mobius Vine : 97U53Wxh : VestigeAll_Rare_MaxHPPerCombat_Equip
+Amulet of Floral Transposition : wwSAg7ST : VestigeAll_Rare_OnDodgeBoost_Equip
+Uhnic Charge : dylt8F7L : VestigeAll_Rare_OrbBuff_Equip
+Bounty Hunter's Pistol : SvJLVvkS : VestigeAll_Rare_Overkill_Equip
+Harbinger's Trophy : exeRJkCW : VestigeAll_Rare_PhysicalOnOverkill_Equip
+Inkley Map : 7xo0HIKl : VestigeAll_Rare_PowerPerMana_Equip
+Stone Pitchpipe : 1NQDSNgG : VestigeAll_Rare_RandomAbilityDiscount_Equip
+Counselor's Ledger : nrgDkWD9 : VestigeAll_Rare_ReductionOnUse_Equip
+Withered Tracks : OWmfpWRe : VestigeAll_Rare_RootImmune_Equip
+Defense Matrix : V97DggGp : VestigeAll_Rare_ShieldOnHealthHalf_Equip
+Hammer of the Broken Rail : 3cz753Io : VestigeAll_Rare_ShieldOnHit_Equip
+Thunderstruck Bell : D6ghQPkJ : VestigeAll_Rare_ShockedOnTurnStart_Equip
+Mossmother’s Embrace : e2RAXQR5 : VestigeAll_Rare_Slippery_Equip
+The Tempest's Wrath : xwpvTWxH : VestigeAll_Rare_SmiteAll_Equip
+Malfunctioning Multitool : 1gTrQWXH : VestigeAll_Rare_SmiteOnCrit_Equip
+Swindler's Getaway : e1bw44d5 : VestigeAll_Rare_SpikedPerDodge_Equip
+Frozen Statue : vJ9ux19N : VestigeAll_Rare_StunOnFrostbite_Equip
+Unearthed Relic : vkYpgRcr : VestigeAll_Rare_UnearthedRelic_Equip
+Verdant Blossom : drJ3Xnn8 : VestigeAll_Rare_VerdantSeedling_Equip
+Wit’s Bloodboiler : KA8Xf44M : VestigeAll_Rare_VigorOnBleed_Equip
+Miner's Gloves : CBfJ7PKS : VestigeC01_Rare_MinerGloves_Equip
+Retractokin : atTv1SyQ : VestigeC02_Rare_LeftoverShuriken_Equip
+Chilling Presence : qlhOrf0D : VestigeC03_Rare_FrostAura_Equip
+Faded Mandala : 0vInzhp0 : VestigeC04_PassiveWeaving_Equip
+Stonecutter’s Tools : W1QdpOKK : VestigeC05_Rare_MomentumStart_Equip
 Quandary Machine
- : 4d98bf3b41aa1ef469d0543cf80ed353 : VestigeC07_Rare_IncreaseDroneDamage_Equip
-Dun’s Head : 884b3206df2623c4e94be843ffcead79 : VestigeAll_Rare_Crit_Equip
-Crystalarium : 5c425e557f425234bb8669d745b57652 : VestigeAll_Rare_Crystalarium_Equip
-Burning Heart : 5602e6f5e2013e44990c45df747ab63f : VestigeAll_Rare_Fire_Equip
-Ink Flat : c0c92bbdf483903439e639407b5b5f18 : VestigeAll_Rare_Mana_Equip
-Poisoned Heart : 2c887264c53ab5d4ca6abbb5a91d33b7 : VestigeAll_Rare_Poison_Equip
-The Sovereign’s Flag : feea17797a4c13141a58a9ae110897ab : VestigeAll_Rare_StunnedDamage_Equip
-Marbled Cuffs : cb8ac8a31c7f488449932313950ab7b7 : VestigeAll_Rare_WeightOfStone_Equip
-Tea for Two : 53eee37854c91194ba648a581a815268 : VestigeAll_Epic_AllyHeal_Equip
-Blessed Brickstones : 8c9ccbfc1bf29c540bb69fb6ed1527e8 : VestigeAll_Epic_APPerTurn_Equip
-Brand of the Frostshade : a608df4044e47fc43af1f41ddd746eab : VestigeAll_Epic_BurnDamageOnBurn_Equip
-Paradigm Shift : 70f40f9408b340d42aa448d42cb36508 : VestigeAll_Epic_CDPerBinding_Equip
-Inkritto : e5bb0b4dedbf1f148be00e3990db2b9c : VestigeAll_Epic_CritCD_Equip
-Dice of Fates : cf2c931d0aae3294a8c6f7343b5ecce3 : VestigeAll_Epic_D20_Equip
-Pile of Tiles : 7393dcc541648a84191c87039c3b8556 : VestigeAll_Epic_DamageRandom_Equip
-The Uhnstave : eaf65997eb6f09c4b84f7fcc4a8f582d : VestigeAll_Epic_DamageReduction_Equip
-Bottled Whirlwind : 88b039117f5cfd240973d70532f744a7 : VestigeAll_Epic_EvasiveOnTurn_Equip
-Tongue of the Frozen Flame  : 24087a57e5685cc4a8c7ef7d630cd9f9 : VestigeAll_Epic_FrostbiteOnBurn_Equip
-Special-Issue Stabilizer : 15c43a96506a7b646ad7f71f792a1cdb : VestigeAll_Epic_FrostbiteProc_Equip
-Crafted Siphons : cced806d9cfad994e9e21e70e010c097 : VestigeAll_Epic_APOnEnemyDefeat_Equip
-Controlled Explosives : 6619b4f61199f464db062e079876c154 : VestigeAll_Epic_ImpactExplosives_Equip
-Karnivol Kandy : f958ac453b261d649b390976e76cb80b : VestigeAll_Epic_KarnivolKandy_Equip
-Miser's Purse : 35b8e50b733823a41b51df23fe7e2945 : VestigeAll_Epic_MisersPurse_Equip
-Archaic Innards : d656145bf6ea17e48a70cb23532b8227 : VestigeAll_Epic_MoveOnFirstTurn_Equip
-Roots of Reprieve : 3e96d285beb73e54091c6dd930d03d45 : VestigeAll_Epic_OnKillReducePhysicalCosts_Equip
-Leaky Pen : d2cc1463fbae1c545ab5bb69aae72f7f : VestigeAll_Epic_OrbSpawn_Equip
-Bone Calcifier : 18da2bbe9fbd82647a37f5f3b51060cd : VestigeAll_Epic_PhysicalOnBeingHit_Equip
-Shaheen's Shimmering Shadow : e2d4e93d6c9121a43ac03a009f943ac0 : VestigeAll_Epic_ShaheenShadow_Equip
-Malformed Tracing : fafbe4e6ce33ab94ba9f8cd9776d1372 : VestigeAll_Epic_ShatteredWillOnCast_Equip
-Forged Lightning Bolts : c16d2451ff8326b45b02dac1b7a93efa : VestigeAll_Epic_SmiteAgain_Equip
-Armored Porcupine : c0eafc50afa505b4184170d0aecca0be : VestigeAll_Epic_SpikedOnShield_Equip
-Magma Metal : cc842e829c266964d8f568c128e96e26 : VestigeC01_Epic_BurnHeat_Equip
-The Tracker’s Contract : a64766974a10b20489521b55a5015b6b : VestigeC02_Epic_ShurikenPouch_Equip
-Seer's Premonition : ff0c6f8df81468044b77773bfec7310b : VestigeC03_Epic_MarkingAura_Equip
-Strings of Fate : 5c2d60c17b04a954a9b0e97ad614d38f : VestigeC04_Epic_ThreadDamage_Equip
-The Last Pillar : 99474f6feed232f4c94c7c560ca735e4 : VestigeC05_Epic_APPerMomentum_Equip
-Captain’s Ciphers : 21f05ee9234c30342aeb53f921331003 : VestigeC07_Epic_BuffMissionLeader_Equip
-Heart of the Last Lifeless : 3f61055dbf4ad7b429c79bb497d2759a : VestigeAll_Legendary_APOnMaxHP_Equip
-Conduit of Hybridized Ages : b177db1003751e64eabcc30ad3e8a958 : VestigeAll_Legendary_APOrb_Equip
-Mumzy's Money Machine : 0569fe7f2227e7747ba68dc98c954741 : VestigeAll_Legendary_APPerGold_Equip
-Wolo's Bloodletter : 7bfe641683faed6488a0d9bac7d71c58 : VestigeAll_Legendary_Bloodletter_Equip
-Disassembly Prototype : 58e6b8325dca50a4c872e2fd230832d6 : VestigeAll_Legendary_CombinatoricGate_Equip
-Vulkus' Bond Enhancer : 444366b63422e5c4686c501151430d0a : VestigeAll_Legendary_ConserveWill_Equip
-Aspect of Ash-Alun : 5b0210ece2b9520468c67c82bc3addc4 : VestigeAll_Legendary_CriticalAspect_Equip
-Baelor's Tongue : 55ff25432b097234787a2d71714bc93a : VestigeAll_Legendary_DamageOnCrit_Equip
-Refractory : 132f090bc1dcca742b32059a55ec07b7 : VestigeAll_Legendary_DamageOnHit_Equip
-The Trickster's Hook : c276374da0743ca4fb54641057628ade : VestigeAll_Legendary_Dodge_Equip
-Contrition of Allyra : 8136b5e3df3972740881cf7fd0973ecb : VestigeAll_Legendary_DoubleShield_Equip
-Needle of Endless Duplication : f2061af76b4de0f4998cbca0719ddde2 : VestigeAll_Legendary_DoubleSpiked_Equip
-Infernal Cascade : 8809976af19ba114691fdbb6742fe971 : VestigeAll_Legendary_Infernal_Equip
-Sparking Battery Coil : c49bea65ba904554bb1ec5f09e04e4e1 : VestigeAll_Legendary_ManaOnAction_Equip
-Ink Tap : b27a99579bc21f24da110c1935743cba : VestigeAll_Legendary_ManaSapper_Equip
-Nim's Oath : 5480c06989e7cbb48b61e35e84f602d7 : VestigeAll_Legendary_NimsOath_Equip
-Ohmic Orb Walkers : 95140a960b6ed3f468ca2836c89094f0 : VestigeAll_Legendary_OhmicOrbWalkers_Equip
-Window to Eternal Longing : 6d48d5b78457b364c8323727d04c0419 : VestigeAll_Legendary_PhysicalOnHeal_Equip
-Byron The Talking Book : bb7128f590bec7149a86c84cb5786e68 : VestigeAll_Legendary_PosessedItem_Equip
-Predator's Quintessence : 4f99184681d836a4299decc4f7e2a63f : VestigeAll_Legendary_PredatorsQuintessence_Equip
-Gavel of the Dam : be9089a92a85ef54387206b4d9a04af0 : VestigeAll_Legendary_ShatteredWillOnHit_Equip
-Prime Essentium : 64fba892c51047948a88e8f56fc863b4 : VestigeAll_Legendary_ShieldOnDamage_Equip
-The Zephyrion : bf64583f4b0c142468711f254aaba971 : VestigeAll_Legendary_ShockedOnHit_Equip
-Taetra Twin : ef8329485fd6a8844985353f296c8dd0 : VestigeAll_Legendary_TaetraTwin_Equip
-The Clepsydranium : e6341d66cbfdbbb49b56c698d31f94a1 : VestigeAll_Legendary_TheClepsydranium_Equip
-The Mirrorspire Pact : 6788e674e397cef48a0ab424e3a5de5b : VestigeAll_Legendary_WhisperedPact_Equip
-The Fountain of Creation : cf0075acbe354c94f8d192abcd0ed057 : VestigeAll_Legendary_WillOnCD_Equip
-Sybil the Lava Lizard : 458891afafad7f04db770266c78c8081 : VestigeC01_Legendary_HeatMax_Equip
-The Emerald Leaf : 8dba4725e6bdb0a4394ba9af01d30170 : VestigeC02_Legendary_Stealth_Equip
-The Seer Shards : 730cc068799e20643962efdaa245c4f8 : VestigeC03_Legendary_APPerAura_Equip
-Loom of the Lost Artisan : beaffc56464244f48929163b15977305 : VestigeC04_WebOfControl_Equip
-The Stonesteel Boulder : ccf23ed328f4692499c4ba1bc6f599f7 : VestigeC05_TemperedMetal_Equip
-The Allysian Glaciator : 3fa8889e742be83459c78c9fa717167b : VestigeC07_Legendary_DamageOnFrostbiteDroneHit_Equip
-Wit’s Book of Magic : 07170fd4cf3645648a297289b0e771e5 : VestigeAll_Legendary_DraftedCD_Equip
-@ : f20165d9b03ba8a41914c80219f8a46b : VestigeAll_InklingsLife_Equip
-Inklings Protection : 4e933155732704547926c0eef64be80c : VestigeAll_InklingsProtection_Equip
-@ : e5886b9a53bfbd24d8414bff5b48a57e : VestigeAll_InklingsRegret_Equip
-Crazy Coolness : ab26c62c9c6651843b7b3610d01bfb6e : Sycophant_ReduceAllCooldown_Potion
-Unintentional Cheapness : 9ea92e99a13495a42911016cbb808737 : Sycophant_ReduceAllCost_Potion
-@ : 1402e72b1c1fe7142885a3454aff11f0 : VestigeTraveler_KwillingNet
-@ : 02a50757d074b344eb59fbca94146909 : VestigeTraveler_MagnifyingGlass
-"Troll Heart Made of Glass" : 17981a8e11ffb294a88075268abdd360 : Troll_ExtraMaxHealth
-@ : d09a0676e3d757c4f8fff89998bb0757 : Troll_ExtraPhysicalPower_Equip
-Flimsy Hammer : 9126e9f3c4a6c844e8bdfc178d10f131 : CoreBinding_C01_Common_Starter
-Smasher Hammer : 71b101fcdfa62d6418cd4e3a5bbc2c4f : T1EpicHammer
-Smashing Hammer : 44f612d084ebe5f43975cb02b6b387d0 : T1RareHammerBalanced
-Charred Hammer : 0a3112a7661888f4489c7748e1890597 : T1UncommonHammerFavorRed
-Smashing Hammer : 6726e689e18938748b9bcddc0f9b10d0 : T1UncommonHammerFavorYellow
-Smasher Hammerr : 325a5d8f2a5902c459ecdff53b6f4998 : T1_Hammer_Epic_V1
-Smasher Hammerrr : f1f29ffdac1e08c42ac4d6e2bd5fbbb8 : T1_Hammer_Epic_V2
-Smasher Hammerrrr : be6a37739171ed34199bbe60cec04de2 : T1_Hammer_Epic_V3
-Smasher Hammerrrrrr : 3a9089449cd0e9f44beea3468566e52d : T1_Hammer_Epic_V4
-Steel Glaive : 1fa8d2f2d772bc040a32ee5c5cbb392b : CommonGlaive
-Rusted Steel : bf1492c9a1781f644a6789458de2fe90 : StarterGlaive
-Rickety Spool : 3015c396f6ebd39498aa532b88282aaa : Spool_Starter
-Binding of Potency : dd019d941ab27fa4e817f3979969cd59 : CoreBinding_C04_Uncommon_BindingOfPotency
-Binding of Entwining : d7c8a0e3b894f6e47b0588f3abf0a71a : CoreBinding_C04_Rare_BindingOfEntwining
-Binding of Infusion : c6a54e43959303944be752f9bc2f2bf6 : CoreBinding_C04_Epic_BindingOfInfusion
-Binding of the Artisan : 2fed22d7cd9576c4ba95468ebe99f0d0 : CoreBinding_C04_Legendary_BindingOfTheArtisan
-Rusted Steel : 9f7d94091f9818b4d97b71b2b21646ba : StarterShields
-Binding of Expansion : ea1f1955a50a1db43aae9287f5df06ab : CoreBinding_C05_Rare_BindingOfExpansion
-Binding of Belligerence : 6405e43a4aaee244d806c32cb0a0af64 : CoreBinding_C05_Epic_BindingOfBelligerence
-Binding of Impenetrability : 4476c5295371d8c4b8bd59cc9a550d64 : CoreBinding_C05_Legendary_BindingOfImpenetrability
-Increment Movement : 072f87e90ce8cc94bb89888a3e6a2ccf : IncrementMovement_Equip
-Spawn Friendly Unit : d093769ac3dc2a84ca3124b3db877dfd : SpawnFriendlyUnit_Equip
-Binding of Size : 523c4df7e31d56243913fd764de4251c : CoreBinding_C01_Uncommon_BindingOfSize
-Binding of Weight : e432179b3ed797a4d9a414c414aea40c : CoreBinding_C01_Rare_BindingOfWeight
-Binding of Aggression : 2c0462890cce9c94783ac3bb5e48ab9c : CoreBinding_C01_Legendary_BindingOfAggression
-@ : cfa01c22a1f9ab749ba5e96f5c91dd15 : CoreBinding_C01_Epic_BindingOfMining_WIP
-Binding of Destruction : 862d4bd2590d85144861e1450f16fd76 : CoreBinding_C01_Legendary_BindingOfDestruction
-Binding Of Marking : 37dc84b5de6d15f4b8d7c5f32ea04c47 : CoreBinding_C02_Uncommon_BindingOfMarking
-Binding Of Sharpness : b7731b78c8a1a9c408b8407ad11cd701 : CoreBinding_C02_Rare_BindingOfSharpness
-Binding of Sharpshooting : 56eca8d447bdc814fb36345705a1f39f : CoreBinding_C02_Uncommon_BindingOfSharpshooting
-@ : f51f95a58463d724a8d4c65863d73b1e : CoreBinding_C02_Legendary_BindingOfLethality
-Binding of Steel : 67631cc8a01451a448c90b7119aec8a6 : CoreBinding_C05_Uncommon_BindingOfSteel
+ : zYaKkHRb : VestigeC07_Rare_IncreaseDroneDamage_Equip
+Dun’s Head : OyUqKHmK : VestigeAll_Rare_Crit_Equip
+Crystalarium : wt0GREff : VestigeAll_Rare_Crystalarium_Equip
+Burning Heart : r9rIQFxu : VestigeAll_Rare_Fire_Equip
+Ink Flat : 66bgIEV9 : VestigeAll_Rare_Mana_Equip
+Poisoned Heart : OsY208lj : VestigeAll_Rare_Poison_Equip
+The Sovereign’s Flag : NYkKBKou : VestigeAll_Rare_StunnedDamage_Equip
+Marbled Cuffs : l5hXyFs7 : VestigeAll_Rare_WeightOfStone_Equip
+Tea for Two : HEsPzGnn : VestigeAll_Epic_AllyHeal_Equip
+Blessed Brickstones : 6z5mtEhm : VestigeAll_Epic_APPerTurn_Equip
+Brand of the Frostshade : GqkEXKvH : VestigeAll_Epic_BurnDamageOnBurn_Equip
+Paradigm Shift : 8BE1xwNx : VestigeAll_Epic_CDPerBinding_Equip
+Inkritto : 37gBGQ0p : VestigeAll_Epic_CritCD_Equip
+Dice of Fates : yyxTLlM3 : VestigeAll_Epic_D20_Equip
+Pile of Tiles : yEjEf8zM : VestigeAll_Epic_DamageRandom_Equip
+The Uhnstave : ISud9xnx : VestigeAll_Epic_DamageReduction_Equip
+Bottled Whirlwind : zoXEduhs : VestigeAll_Epic_EvasiveOnTurn_Equip
+Tongue of the Frozen Flame  : nGS7C5AR : VestigeAll_Epic_FrostbiteOnBurn_Equip
+Special-Issue Stabilizer : ITN1W6SC : VestigeAll_Epic_FrostbiteProc_Equip
+Crafted Siphons : L2IE6AHp : VestigeAll_Epic_APOnEnemyDefeat_Equip
+Controlled Explosives : kMS9CGsV : VestigeAll_Epic_ImpactExplosives_Equip
+Karnivol Kandy : LbNKAION : VestigeAll_Epic_KarnivolKandy_Equip
+Miser's Purse : IWOyBK5x : VestigeAll_Epic_MisersPurse_Equip
+Archaic Innards : XMCFhB2D : VestigeAll_Epic_MoveOnFirstTurn_Equip
+Roots of Reprieve : a0PEFegF : VestigeAll_Epic_OnKillReducePhysicalCosts_Equip
+Leaky Pen : LjD5DAqf : VestigeAll_Epic_OrbSpawn_Equip
+Bone Calcifier : RgegKPK8 : VestigeAll_Epic_PhysicalOnBeingHit_Equip
+Shaheen's Shimmering Shadow : KLJlEsFC : VestigeAll_Epic_ShaheenShadow_Equip
+Malformed Tracing : PXsXG31K : VestigeAll_Epic_ShatteredWillOnCast_Equip
+Forged Lightning Bolts : tPuR9vJT : VestigeAll_Epic_SmiteAgain_Equip
+Armored Porcupine : Djv18J0x : VestigeAll_Epic_SpikedOnShield_Equip
+Magma Metal : 7zM6ePvY : VestigeC01_Epic_BurnHeat_Equip
+The Tracker’s Contract : tDsca3Em : VestigeC02_Epic_ShurikenPouch_Equip
+Seer's Premonition : wkTdmr6R : VestigeC03_Epic_MarkingAura_Equip
+Strings of Fate : zREuqMVR : VestigeC04_Epic_ThreadDamage_Equip
+The Last Pillar : K5DWlEWC : VestigeC05_Epic_APPerMomentum_Equip
+Captain’s Ciphers : EKN3dBet : VestigeC07_Epic_BuffMissionLeader_Equip
+Heart of the Last Lifeless : JWoyM2oq : VestigeAll_Legendary_APOnMaxHP_Equip
+Conduit of Hybridized Ages : JI8baRwf : VestigeAll_Legendary_APOrb_Equip
+Mumzy's Money Machine : rr1osA4u : VestigeAll_Legendary_APPerGold_Equip
+Wolo's Bloodletter : uDsTNvn1 : VestigeAll_Legendary_Bloodletter_Equip
+Disassembly Prototype : CybW1AR3 : VestigeAll_Legendary_CombinatoricGate_Equip
+Vulkus' Bond Enhancer : JUkmHlrz : VestigeAll_Legendary_ConserveWill_Equip
+Aspect of Ash-Alun : cSOQAHWJ : VestigeAll_Legendary_CriticalAspect_Equip
+Baelor's Tongue : gAGhAQPO : VestigeAll_Legendary_DamageOnCrit_Equip
+Refractory : CXFFhtuI : VestigeAll_Legendary_DamageOnHit_Equip
+The Trickster's Hook : PaGYS89o : VestigeAll_Legendary_Dodge_Equip
+Contrition of Allyra : SSRpGcKb : VestigeAll_Legendary_DoubleShield_Equip
+Needle of Endless Duplication : j9An7ba3 : VestigeAll_Legendary_DoubleSpiked_Equip
+Infernal Cascade : BRdwTp28 : VestigeAll_Legendary_Infernal_Equip
+Sparking Battery Coil : k8VbcIas : VestigeAll_Legendary_ManaOnAction_Equip
+Ink Tap : GeMFuoBy : VestigeAll_Legendary_ManaSapper_Equip
+Nim's Oath : DBJk1U7y : VestigeAll_Legendary_NimsOath_Equip
+Ohmic Orb Walkers : IErCsrr3 : VestigeAll_Legendary_OhmicOrbWalkers_Equip
+Window to Eternal Longing : wPKslpHa : VestigeAll_Legendary_PhysicalOnHeal_Equip
+Byron The Talking Book : Xj8ShuSl : VestigeAll_Legendary_PosessedItem_Equip
+Predator's Quintessence : Y18B75ww : VestigeAll_Legendary_PredatorsQuintessence_Equip
+Gavel of the Dam : jthsGHgM : VestigeAll_Legendary_ShatteredWillOnHit_Equip
+Prime Essentium : m36s619B : VestigeAll_Legendary_ShieldOnDamage_Equip
+The Zephyrion : 5bE8tuID : VestigeAll_Legendary_ShockedOnHit_Equip
+Taetra Twin : tFl8jkpD : VestigeAll_Legendary_TaetraTwin_Equip
+The Clepsydranium : aLoEMtQu : VestigeAll_Legendary_TheClepsydranium_Equip
+The Mirrorspire Pact : fBWwTTov : VestigeAll_Legendary_WhisperedPact_Equip
+The Fountain of Creation : lKqBgTL1 : VestigeAll_Legendary_WillOnCD_Equip
+Sybil the Lava Lizard : S8tT2G8e : VestigeC01_Legendary_HeatMax_Equip
+The Emerald Leaf : N6zGAylf : VestigeC02_Legendary_Stealth_Equip
+The Seer Shards : fWVsDXXG : VestigeC03_Legendary_APPerAura_Equip
+Loom of the Lost Artisan : NugXS8Gm : VestigeC04_WebOfControl_Equip
+The Stonesteel Boulder : uvCNMQBd : VestigeC05_TemperedMetal_Equip
+The Allysian Glaciator : GAXn5WEG : VestigeC07_Legendary_DamageOnFrostbiteDroneHit_Equip
+Wit’s Book of Magic : rTeM1l8v : VestigeAll_Legendary_DraftedCD_Equip
+@ : H3RLp6bz : VestigeAll_InklingsLife_Equip
+Inklings Protection : Gh3fa4SJ : VestigeAll_InklingsProtection_Equip
+@ : gsVfkGdh : VestigeAll_InklingsRegret_Equip
+Crazy Coolness : v8B3xuQI : Sycophant_ReduceAllCooldown_Potion
+Unintentional Cheapness : 2TBKKRtK : Sycophant_ReduceAllCost_Potion
+@ : yhxpEqxu : VestigeTraveler_KwillingNet
+@ : A1lDJzID : VestigeTraveler_MagnifyingGlass
+"Troll Heart Made of Glass" : bznUh9SL : Troll_ExtraMaxHealth
+@ : kudI58dI : Troll_ExtraPhysicalPower_Equip
+Flimsy Hammer : rjvQ0j36 : CoreBinding_C01_Common_Starter
+Smasher Hammer : BvtVng7V : T1EpicHammer
+Smashing Hammer : YcfyPMn2 : T1RareHammerBalanced
+Charred Hammer : GQTaaskf : T1UncommonHammerFavorRed
+Smashing Hammer : MAxWqI0j : T1UncommonHammerFavorYellow
+Smasher Hammerr : n0FeceMj : T1_Hammer_Epic_V1
+Smasher Hammerrr : 86KzGHYg : T1_Hammer_Epic_V2
+Smasher Hammerrrr : 2zTBXyTO : T1_Hammer_Epic_V3
+Smasher Hammerrrrrr : dErCt7Dm : T1_Hammer_Epic_V4
+Steel Glaive : 9ryJPIxq : CommonGlaive
+Rusted Steel : DCPtxU3u : StarterGlaive
+Rickety Spool : s5NTb1Ja : Spool_Starter
+Binding of Potency : kkAvvBwd : CoreBinding_C04_Uncommon_BindingOfPotency
+Binding of Entwining : HI8v7w4a : CoreBinding_C04_Rare_BindingOfEntwining
+Binding of Infusion : hRjFkPlG : CoreBinding_C04_Epic_BindingOfInfusion
+Binding of the Artisan : aJszSTdN : CoreBinding_C04_Legendary_BindingOfTheArtisan
+Rusted Steel : 0dMkLV5S : StarterShields
+Binding of Expansion : 60UjItSx : CoreBinding_C05_Rare_BindingOfExpansion
+Binding of Belligerence : fT1Y5fQf : CoreBinding_C05_Epic_BindingOfBelligerence
+Binding of Impenetrability : UdLpqgN3 : CoreBinding_C05_Legendary_BindingOfImpenetrability
+Increment Movement : bVJEbLwD : IncrementMovement_Equip
+Spawn Friendly Unit : q1NasQb7 : SpawnFriendlyUnit_Equip
+Binding of Size : 1sfvWNf8 : CoreBinding_C01_Uncommon_BindingOfSize
+Binding of Weight : zSS02ylP : CoreBinding_C01_Rare_BindingOfWeight
+Binding of Aggression : vV0mAJsK : CoreBinding_C01_Legendary_BindingOfAggression
+@ : KzLrnM97 : CoreBinding_C01_Epic_BindingOfMining_WIP
+Binding of Destruction : C7udRcsA : CoreBinding_C01_Legendary_BindingOfDestruction
+Binding Of Marking : p7MmjPYJ : CoreBinding_C02_Uncommon_BindingOfMarking
+Binding Of Sharpness : MT2QwCXK : CoreBinding_C02_Rare_BindingOfSharpness
+Binding of Sharpshooting : WOszlkAB : CoreBinding_C02_Uncommon_BindingOfSharpshooting
+@ : Hswc2qPN : CoreBinding_C02_Legendary_BindingOfLethality
+Binding of Steel : bAgXW5Dp : CoreBinding_C05_Uncommon_BindingOfSteel
 ```
 
 ## LootListData
 This is a List of Pairs of EquipmentData and an int which decides the weight/change of said Equipment in that list. Adding/Removing a pair (called LootTicket) will let Equipment appear/disappear from selections, drafts, ... . Change the integer will change the chance at which certain Equipment Appears.
 
 ```
-Event_Keymaker_KeyPile_LootList : b6552da65c585764ea38ee036eefbb18
-Treasurepot_GainRunCurrency_LootList : 1cc3a236b3803bf4989cae32bbc82e60
-SycophantVestigeList : 6a4660fae5505cf4194d1c79b005ebc9
-TravelerVestigeList : fa2043cb07a524a4e8e66e92cdb69577
-TrollVestigeList : 675d7a900d993194ab38aa5a8592bd85
-ItemDraft_SentientInkling_LootList : c5ddef2ca6738c94f9b15e93d70aaab8
-Pilfer_All_Vestige_LootList : 61b622cc7183f834f874f6291eb68c9c
-Pilfer_Consumable_LootList : 9508a935fc3535642ab13d4fbb533b57
-Pilfer_LootList : fc7f41a0b5a857845abe462dec8316d3
-Pilfer_LootList_NotGuaranteed : 60fc83eba051ef941a5d99cf0e7f20be
-Pilfer_WorldItems_LootList : abb4cc3b7b543d943937bc3f3a20fe74
-GoldCurrency1 : a32c7ac009d81654ebb3fcd1ca0fd482
-GoldCurrency2 : e1795374a51a97148bdf23588bb173d0
-GoldCurrency3 : e2f6ebf9518cb314ea991b75480723f0
-GoldCurrency4 : ceb36ed41409aed44af951a306a31bdc
-GoldCurrency_NotGuaranteed : ecc3b37897bdbee428101ccdc32b1c74
-HealingItemBasic : 9f936b2a06b7cce4892418e67793a6bf
-RunCurrencyBasic : f1b0174395166324095088bd3dc9c97d
-RunCurrencyHighValue : c2be61dea3e63f74db82ed13adfe8f2c
-RunCurrencyOnly1X : c43eca02f0f5c464eb78503058106d7d
-RunCurrencyOnly2X : 46c1bfd8c7c0b0e449eb476836a7d85a
-RunCurrencyOnly4X : ec642745558ef4f4c8dc5fad4bdb3fc1
-RunCurrency_HighNotGuaranteed : 66ad519a8cdf9ac43bf5bf87d56ac7f3
-RunCurrency_NotGuaranteed : f9f39d84cf7d1b24eae1b4b981459aed
-DestructibleBasic : 53ee679a378701341a57a51db35e7893
-DestructibleBasic2nd : b2e994c2dbc1f6e42a276c85ce14ac04
-DestructibleBasic3rd : fadd90fcf7db4d54ebfb8cf801e034c4
-DestructibleBasicNotGuaranteed : a693c82853f20fa478383ece2a0fb991
-DestructibleEquipmentChanceList : d85b1c46a4d884e4a85c277cd4c62a49
-DestructibleExtraHealingLowUnrankedOnly : e95c2f5d245a51c42bf528c9b4fd83c1
-AllClassVestigeList : d2fa7e872adba3446aa03461e1e37cf9
-AllEquipmentList : 749da0c8b7a971c43b3340085d5a5ae0
-AllVestigeList : ebe4978da2405d9449b1751898a7eb3e
-AllVestigeList_ClassVestigeHighWeight : d2ad22172450a7343a6f949c31cb68e3
-C01_MagmaMiner_WeaponList : 3f0c7bf5a294dba4c98402aec8973877
-C02_Mosscloak_WeaponList : fab6993b861bc674b94a3236b7744c58
-C04_Weaver_WeaponList : bc4f8f4f618242a47abbeb48ac3c256e
-C05_Obelisk_WeaponList : 8ec9dcc44737a4845b46d416c8c8aeaf
-CommonAccessoryList : fa8b3317b305347428874733b5ec29b5
-EpicAccessoryList : 4a9ec9a91269ae54cb13befd54b2caf4
-LegendaryAccessoryList : 65c7c49dcc639684381121893f6024b1
-RareAccessoryList : db9ff1bb33792824dafc1b9da229cfb7
-StarterArmorList : ad8f8669458eeb5489456378b12e36bb
-StarterKwillList : 560601baead552a4cbed65d6ff48f1c8
-StarterWeaponList : e60a090f40c242e49bf6ff1f0b5fa5b0
-UncommonAccessoryList : e3d7e6e31f3ddd8428fab35d3b1db877
-WeaponList : 6abc10ecfad92ca4bbef1f38b8584368
-AllFishList : 8c6412abe184f5d45ae7a28e8a936034
-AllKeyList : d85e62ebbdfcaad42ad006bc89dd137e
-BasicKeyOnly : bdfb2e3074e18cc43bcc7a4bdf09c397
-DestructibleSharedList : e95631b98fda6e8469e0ecb398b52d95
-FishingHoleList : 2c3099420e938c04c83f9706cd585df7
-MemoryBlueprintsList : 39b062553b656dc478e15076edef882d
-Potion_List : 0d7b73fd9a5d7f44eb4c5d0a94926fc2
-Potion_Rare+_List : 38cd1cd4b2b2d824b909f161ab2159c8
-Potion_Starter_List : a91c347c1668c254686c543335c0e69e
-TaskQuillList : 025a3ec3406f5c44690a3d2d9ff2f057
-TaskQuillList_HighChance : 724622c8d58d8f141ab89ff4d639c5da
-TaskQuillList_LowChance : 5aa5329634775034f8ad50dc61c1ead8
-TaskQuillList_MediumChance : 9d8abee6da734dd4791ee78b0b7304ec
-WorldItemList : 95afff54dc5ecb344b32e9a5548534b6
-WorldItemLowChanceList : 2a997f8a5a7c7ec4eac7f8523ee65f41
-BonkUpgrade_Legendary_Mine_LootList : 1c957d21e431aaf45b401842c001c5c5
-BonkUpgrade_Legendary_Mine_LootList_NotGuaranteed : ca028996ba0fe594b8c98c7ea8abb466
-LeapingStrike_Legendary_Excavate_LootList : 29eafc5ad0cc02d43ac5b37b37523631
-LeapingStrike_Legendary_Excavate_LootList_NotGuaranteed : 708f7d34407e0d4488f73e930b58b57d
+Event_Keymaker_KeyPile_LootList : IflG2bLd
+Treasurepot_GainRunCurrency_LootList : LN6xEULX
+SycophantVestigeList : XtxOcsTt
+TravelerVestigeList : EejIeuoN
+TrollVestigeList : y3FHx1PC
+ItemDraft_SentientInkling_LootList : RP8YBtRE
+Pilfer_All_Vestige_LootList : dA8sk7tj
+Pilfer_Consumable_LootList : 3KzkdbeX
+Pilfer_LootList : FV6NMNjS
+Pilfer_LootList_NotGuaranteed : 2vUbuNHB
+Pilfer_WorldItems_LootList : oIwl50Mx
+GoldCurrency1 : ponI9V8s
+GoldCurrency2 : 9KjvyQyw
+GoldCurrency3 : whJlDyKf
+GoldCurrency4 : ah73zN0E
+GoldCurrency_NotGuaranteed : 6XkvWA0F
+HealingItemBasic : Q8RlAoKU
+RunCurrencyBasic : r6VYw6rW
+RunCurrencyHighValue : 4Y4wCXDW
+RunCurrencyOnly1X : ELm2UXD4
+RunCurrencyOnly2X : qUOsWOII
+RunCurrencyOnly4X : R08jbqL6
+RunCurrency_HighNotGuaranteed : PItF1NLF
+RunCurrency_NotGuaranteed : NzJmWwwX
+DestructibleBasic : Rr8DmkgV
+DestructibleBasic2nd : aRlp392v
+DestructibleBasic3rd : 1JTmkajl
+DestructibleBasicNotGuaranteed : SFDauUBL
+DestructibleEquipmentChanceList : ngfGqA60
+DestructibleExtraHealingLowUnrankedOnly : r68IA4mt
+AllClassVestigeList : LGBrNDJu
+AllEquipmentList : SATx0CNY
+AllVestigeList : QAgrXo76
+AllVestigeList_ClassVestigeHighWeight : H8uYIwdr
+C01_MagmaMiner_WeaponList : EMSkGyEt
+C02_Mosscloak_WeaponList : 0uIsLDjS
+C04_Weaver_WeaponList : IlInh58L
+C05_Obelisk_WeaponList : 2lBrUmrY
+CommonAccessoryList : bTWu3Eqy
+EpicAccessoryList : eaTq0mzN
+LegendaryAccessoryList : HwxCGBrx
+RareAccessoryList : A0DKVmzn
+StarterArmorList : nV5BnvoG
+StarterKwillList : Rqyj7p3b
+StarterWeaponList : AKSmx9sd
+UncommonAccessoryList : tbhhcTuI
+WeaponList : 6yj2Acvo
+AllFishList : BhXuVmxK
+AllKeyList : rxpyO1SQ
+BasicKeyOnly : B2141kRw
+DestructibleSharedList : wLvWpwCw
+FishingHoleList : rfwAtzFO
+MemoryBlueprintsList : CBJot4tn
+Potion_List : l88Maw6r
+Potion_Rare+_List : Hr30EtTE
+Potion_Starter_List : P0M6crP2
+TaskQuillList : 0DbBquGN
+TaskQuillList_HighChance : oJEFrAh9
+TaskQuillList_LowChance : FnsYmHRg
+TaskQuillList_MediumChance : CBSaGxQb
+WorldItemList : O0OTMWII
+WorldItemLowChanceList : o0o0l9kB
+BonkUpgrade_Legendary_Mine_LootList : RBJLPBqg
+BonkUpgrade_Legendary_Mine_LootList_NotGuaranteed : vp7gl6WL
+LeapingStrike_Legendary_Excavate_LootList : qUB5Ylnw
+LeapingStrike_Legendary_Excavate_LootList_NotGuaranteed : E5HdLHqU
 ```
 
 ## LootTableData
 These contain different things, but the interesting one is that each contains random LootLists which provide a random drop item each. They might also Filter each LootListData by a certain rarity.
 
 ```
-SeaBreach_Interactable_LootTable : a266f286db2297a48a32f4f5687c1838
-Event_BloodMerchant_Totem_Rare_LootTable : 8403d38a500adeb46bc8263b3565d4a9
-Event_BloodMerchant_Totem_RunGold_LootTable : 0cdbd3197c23ec24cb132f84e3e20398
-Event_DelayedGratification_LegendaryFontCountdown_LootTable : 68eccd0ca39c6424fb249235e4752743
-Event_DelayedGratification_RareFontCountdown_LootTable : 8115ea6ddf2955047a7a85487bce67eb
-Event_Gambling_LootTable : 27e7926713d61a54b90f544fd574ad2e
-Event_Handcrafted_GetEpic_LootTable : b887a423ef9a250478d19c733e3afbde
-Event_Handcrafted_GetRare_LootTable : db23a3a03ef7c92468c8d9032294b30b
-Event_Handcrafted_GetUncommon_LootTable : 51f4a826828617a46877668e710e2904
-Event_Keymaker_KeyPile_LootTable : b67cbfa168ec2f84ab60c75f7494bd50
-Event_Keymaker_RandomKey_LootTable : 20530b463a4c6f746a28c7938be2f55f
-Event_Keymaker_RandomPotion_LootTable : ddb72928ee99abb41ae0a29c12be8384
-Event_LoanShark_GainLargeKwillingsAndDebuff_LootTable : 894d070d64f8ede44b34d78ef4e5f4bb
-Event_LoanShark_GainSmallKwillings_LootTable : 974754900c3086143bcd263b25e06adf
-Event_LoanShark_PayKwillingsGainBuff_LootTable : 730c7563334d2f045b6027cbae87b89d
-Event_Lucky_BigRewardNoLuck_LootTable : cd8ce5dc77ced8a44b524f4b0b3a7a69
-Event_Lucky_MidRewardLowLuck_LootTable : fa3300c0c5ccd5447aee4b78cd2d595c
-Event_RandomReroll_GetReroll_LootTable : a680e5076891ef04286138c2b7381e8f
-Mutator_DraftsAreRandomDrops_CommonDropTable : 76cad82db02c18d4f90fc95ec62bbc87
-Mutator_DraftsAreRandomDrops_EpicDropTable : b6c0e21cac92b3349a84b35a0b681812
-Mutator_DraftsAreRandomDrops_LegendaryDropTable : 811c36a54fcd8d74bbc0a51f5803f4aa
-Mutator_DraftsAreRandomDrops_RareDropTable : 5fab2f4f06089f44ab4c80b5cd2892a9
-Mutator_DraftsAreRandomDrops_UncommonDropTable : e930eddf4eda09f44991ad633832ce1e
-Treasurepot_GainRunCurrency_Death_T1_LootTable : 21300287133e4984d9f92e8989811156
-Treasurepot_GainRunCurrency_Death_T2_LootTable : 33c1887c9c5c92045b05a5b15faf12ec
-Treasurepot_GainRunCurrency_Increment_T1_LootTable : dbebf369e76602645953c6d3876e9d29
-Treasurepot_GainRunCurrency_Increment_T2_LootTable : d63eaa53f9d3f224bbc23f338147f629
-AbilityUpgradeDraft_Interactable_LootTable : 4deab4e2427c6bf49a4997385a7de23b
-Heal_Interactable_LootTable : 4aaf0080707c18e4c8aa1a2895dfe7b1
-MemoryDraft_Interactable_LootTable : 1adcc1b010c5f0e4f82ab1b4bc802838
-Pilfer_All_Vestige_LootTable : 21551973476386144b02a995bde755ea
-Pilfer_Base_LootTable : 669382bfc3182ac4d93c03aba2e2d00e
-Pilfer_Consumable_LootTable : 34e1670fd5d479343bcf0dc5b00d1b26
-Pilfer_Medium_LootTable : 458e418f4c31e6142933aeec875b4cd5
-Pilfer_Vestige_Epic_LootTable : db568a6ab1a91d04198ce38a57614ec1
-Pilfer_Vestige_Legendary_LootTable : 6a90bba60e120c846a24c9ffdda2a5b4
-Pilfer_Vestige_Rare_LootTable : 23c103500dd3541458ec2d9b518367a9
-Pilfer_Vestige_Uncommon_LootTable : 8bd326a2f8f63e648b348bdc8498886b
-BaseQuestPackLootTableData : 20e83d7e6ebde4142aa986f23e65c953
-Counselor_001_QuestPack_LootTableData : 257e2cecf88b5864b82a5973f295ccea
-Spooler_001_QuestPack_LootTableData : efe58d5ec56249545a34742b91466e99
-Stigmatist_001_QuestPack_LootTableData : fc413926c7d869544a66da7d8561e5c7
-Tinkerer_001_QuestPack_LootTableData : 0af37d5e2b3733942a86d1a1712a3e44
-OneGlyph_LootTable : f26aa785e03084041a15bf1575809921
-SmallAmountRunCurrency_LootTable : d5579b9b164851f41be8b1f0cfabafe5
-VerySmallAmountRunCurrency_LootTable : 5b6cf37bd5f44cc4d8060f5b9d5cd5e7
-VerySmallAmountRunCurrency_VeryLowGlyphChance_LootTable : 48f710364001e4e4f8b4496b9b9c26df
-FadingStoryRewardTable : fa0466e9c7d88d447a70e78c33a0fb1f
-Glyph_T1_RewardTable : 90be78afd7625dd45828ea81e4f169b7
-Glyph_T2_RewardTable : 99e34317f22336b4283ed4720b1c3b3d
-GoldCurrencyRewardTable : b0ae1891e3d22e54597d60a3ee729d9b
-InkwellRewardTable : 5144f1212be4bee4797c76c66b5c6f98
-KwillingCage_T1_RewardTable : ee2cc03c2ec09064887828be475a9231
-KwillingCage_T2_RewardTable : b5b2fa856b78fca41a98290a0f9b3147
-BasicDestructible_Personal_LootTable : ea769babd23dc24408628c6557c6c384
-BasicDestructible_Shared_LootTable : cae9d262aa972d048a5f4b7f6d848046
-HealingItemRewardTable : cc0b244a3b7161d438b00aa11b54e23b
-MemoryBlueprintItemRewardTable : ac8b941173752604ab027b7ff67240bc
-Challenge_EncounterRewardTable : aafc5684035ff604a9dd5bb65dff8085
-MiniBoss_EncounterRewardTable : b23078af597d1e8498d96af0191772d0
-Segment1_EncounterRewardTable : e16d1914012c8974fb77feb9cd9f06f3
-Segment2_EncounterRewardTable : d7f808ec608b5d941aae69f160d3e659
-Villain_Kraken_EncounterRewardTable : 8852b8a029d19a046b9c62ddd08fa9c0
-Villain_Raven_EncounterRewardTable : 79090edc95435814c965a6011b722e61
-Villain_Shadow_EncounterRewardTable : 21edb340748fcbd438f33aa8b358f8dc
-BloodMerchantRewardTable : dd7dd4206520805428fc5b677d2110a1
-KwillingField_RunCurrencyRewardTable : 60c7f979e18bcdc469bffdfc87a8ec0b
-BloodMerchantLootTableData : e8e9f19765281ab42a08c590672be3a4
-Chest_Prologue_Intro : 913415d0afae5294181dbe1d6deacf19
-Prologue_Kwill : ac1fdeed8c59e5e4aaae183454f7f0cf
-DEPRECATED_RunQuestRewardsS2 : e9c07bffa6b4980498fef9a951dd503a
-DEPRECATED_RunQuestRewardsS3 : 2c7ff6a3b742bf840b060a1f1b462c40
-RunQuestRewards_LootTable : 0a6c89e40a1c2644ba3eef0272cb942e
-FishingHole : 18a1faf07e15b8449b7b9a61c09378fe
-FishingHole_Seawell2 : e448d10d44b21954ead8af70f70b2dca
-Atheneum3__Group1_LootTable : fa8e8a576293d324e8dc5ffbea33318f
-Atheneum2__Group_Ink1_LootTable : dc73ccfa7a1074a478176d9525e4a275
-WorldFragments2__Group_Ink1_LootTable : 976c4d2276c5533498c12641997d2a88
-WorldFragments2__Group_Ink2_LootTable : fc73cf01716098e46b27b311c6311d28
-TreasureChest_Segmentboss : 021818785129ff540a5aed30d4e01811
-DefeatMiniboss_LootTable : 68c5013eaf29af549b631fc09dce153d
-InkOrb_Boss : db6e4f835ef966540ba120a37431ce18
-InkOrb_KeyOnly : 3c35191a1249ea346b21411e69c354bd
-InkOrb_Segment2Boss : 311a5bbaffa45b7489d7e5c06522d05c
-InkOrb_Small : bc4132b0c1dac4e438d761dadabe3a74
-PotionsConsumables : a50cbe9c2dd61904e8b440a97ff37295
-PotionsConsumables_Starter : ea4ea0828480e78429890ed0efe03803
-BossTreasureChest_Stage0 : 8bb5af89c07b9b441bc6612be37e00c6
-TreasureChest_Starter : aa08036d8fc924c42b7df5617b7dc97b
-ProvingGrounds_EquipmentVendor_Accessory_Epic : b3dcf99ae13c2c542a6fa6f8d21e8183
-ProvingGrounds_EquipmentVendor_Accessory_Legendary : 44af07cbd309df74b991f801ff7cc795
-ProvingGrounds_EquipmentVendor_Accessory_Rare : 317dc3e3f500acb41bb1c8f12f7f46b2
-ProvingGrounds_EquipmentVendor_Accessory_Uncommon : 84dd34131f87ee046a0481102d1095ce
-ProvingGrounds_EquipmentVendor_Conduit_Epic : f8f327d1f0efe084c8d073bff9341f5a
-ProvingGrounds_EquipmentVendor_Conduit_Legendary : 118130edf0d03fe49a9fa3cd296bc748
-ProvingGrounds_EquipmentVendor_Conduit_Rare : b17094358ac4cf446bf66c7d248e4982
-ProvingGrounds_EquipmentVendor_Inspiration_Epic : 1597059762c9d664a9ccb2446df454ee
-ProvingGrounds_EquipmentVendor_Inspiration_Legendary : a48cdc0bad89c474b8de0ff775e505e0
-ProvingGrounds_EquipmentVendor_Inspiration_Rare : 469a3443509175b4bb3c5ad983c27e71
-ProvingGrounds_EquipmentVendor_Usable_Epic : 27eaf144484bc2849bf1dbe3a156d097
-ProvingGrounds_EquipmentVendor_Usable_Legendary : 61b874d98b844704f83678051087127c
-ProvingGrounds_EquipmentVendor_Usable_Rare : 877932071e53ca54881007c6e2e267ec
-ProvingGrounds_EquipmentVendor_Weapon_Epic : f98fa03f8408ab5488515dcaa60f4e67
-ProvingGrounds_EquipmentVendor_Weapon_Legendary : 822724cdc0f7f5b49953c4b3fd7935e4
-ProvingGrounds_EquipmentVendor_Weapon_Rare : c6729ccddd31dbf41b6fe59ec2d70e41
-C05_OB_Inscription_LootTableData : 269099b54f142b843bb373de62efcbc9
-S2_Captive__100_Appendage_LootTableData : 1387f6cbd12969e46bbafbb6e82f9f8a
-S2_Captive__200_Appendage_LootTableData : 3ad4f140e33a2c74e86b88d0a148ca8a
-S2_Captive__300_Appendage_LootTableData : 5801cd0bd2a35e14295d3876665a2c55
-S2_Explore__300_Leg_LootTableData : 02605cd561e036642b30600ba40c81b6
-Season1_010_Scribe_OpalSlab_LootTable : 1881d70b5319b3a4c8a314c54a78d324
-BonkUpgrade_Legendary_Mine_LootTable : 904548296a69fd04198088f59d2cfe5d
-LeapingStrike_Legendary_Excavate_LootTable : 2b9de4f5588ea0a4d925990b476035bf
-SmashUpgrade_Legendary_Demolish_LootTable : 2cb55375abe359944965cac883611b69
-C07_SC_Aspect_LootTableData : 4dd39faacd8ff8545b8e747b2a33bd31
-C07_SC_Key_LootTableData : b7c514bc43bb6894ea9ee5e62a87c221
-Gardener_030_Shears_RewardLootTable : 5f64b19c40823a24a97916c5cc3e80f0
-VestigeAll_Rare_GoldOnConsume_LootTable : 1c6e41d7940b4584895e1e5f04250440
-VestigeTraveler_KwillingNet_RunGold_LootTable : aca14b3a3e8f93744a5996dfa857ffd3
+SeaBreach_Interactable_LootTable : Mm1MmAgm
+Event_BloodMerchant_Totem_Rare_LootTable : A6HESHqO
+Event_BloodMerchant_Totem_RunGold_LootTable : BGsRkVua
+Event_DelayedGratification_LegendaryFontCountdown_LootTable : 1kPxEMfj
+Event_DelayedGratification_RareFontCountdown_LootTable : QWo4QQm0
+Event_Gambling_LootTable : kW2HubCT
+Event_Handcrafted_GetEpic_LootTable : shWFAnbp
+Event_Handcrafted_GetRare_LootTable : BPPTHV8p
+Event_Handcrafted_GetUncommon_LootTable : FhFHYmlH
+Event_Keymaker_KeyPile_LootTable : nLSAzJkd
+Event_Keymaker_RandomKey_LootTable : melmk1dP
+Event_Keymaker_RandomPotion_LootTable : khg9FcWw
+Event_LoanShark_GainLargeKwillingsAndDebuff_LootTable : bnht4r1A
+Event_LoanShark_GainSmallKwillings_LootTable : 3QkT99N5
+Event_LoanShark_PayKwillingsGainBuff_LootTable : 42DjAwNr
+Event_Lucky_BigRewardNoLuck_LootTable : cnRwmDOn
+Event_Lucky_MidRewardLowLuck_LootTable : 5PAMQusN
+Event_RandomReroll_GetReroll_LootTable : zn3hIwrv
+Mutator_DraftsAreRandomDrops_CommonDropTable : b6S3rDKx
+Mutator_DraftsAreRandomDrops_EpicDropTable : VFJ5OsLO
+Mutator_DraftsAreRandomDrops_LegendaryDropTable : tzRVFIXf
+Mutator_DraftsAreRandomDrops_RareDropTable : 4Y9GRJgV
+Mutator_DraftsAreRandomDrops_UncommonDropTable : g1wetXsV
+Treasurepot_GainRunCurrency_Death_T1_LootTable : L4A7Nqfm
+Treasurepot_GainRunCurrency_Death_T2_LootTable : dLxbaNBo
+Treasurepot_GainRunCurrency_Increment_T1_LootTable : 8DDTFzry
+Treasurepot_GainRunCurrency_Increment_T2_LootTable : OOBJEotv
+AbilityUpgradeDraft_Interactable_LootTable : l4JWTb1O
+Heal_Interactable_LootTable : o2RAT7C2
+MemoryDraft_Interactable_LootTable : T6NLLBup
+Pilfer_All_Vestige_LootTable : WTgxKXGy
+Pilfer_Base_LootTable : Dv42zHNL
+Pilfer_Consumable_LootTable : HW1qT7gU
+Pilfer_Medium_LootTable : dA9t4bvJ
+Pilfer_Vestige_Epic_LootTable : PAOIuc7c
+Pilfer_Vestige_Legendary_LootTable : b7ypqm7p
+Pilfer_Vestige_Rare_LootTable : JTEGuq3g
+Pilfer_Vestige_Uncommon_LootTable : nW9K7zxX
+BaseQuestPackLootTableData : WO9H8Yod
+Counselor_001_QuestPack_LootTableData : JheGH9oH
+Spooler_001_QuestPack_LootTableData : x5YLqOCr
+Stigmatist_001_QuestPack_LootTableData : shHO36Q8
+Tinkerer_001_QuestPack_LootTableData : lJIOKcgu
+OneGlyph_LootTable : 5dKgVCqY
+SmallAmountRunCurrency_LootTable : baacmbsB
+VerySmallAmountRunCurrency_LootTable : 9DRIxGnx
+VerySmallAmountRunCurrency_VeryLowGlyphChance_LootTable : rbxp9rrU
+FadingStoryRewardTable : rkscuuaK
+Glyph_T1_RewardTable : QFDQAKD8
+Glyph_T2_RewardTable : gYqkOP9U
+GoldCurrencyRewardTable : Rhd2eARK
+InkwellRewardTable : 0lsdWjIx
+KwillingCage_T1_RewardTable : vwdIqpep
+KwillingCage_T2_RewardTable : yFxAJcx3
+BasicDestructible_Personal_LootTable : IkWWgO4U
+BasicDestructible_Shared_LootTable : EprncCPg
+HealingItemRewardTable : V6TGqbWk
+MemoryBlueprintItemRewardTable : lQqpUkkR
+Challenge_EncounterRewardTable : pLKYxKM3
+MiniBoss_EncounterRewardTable : 7kGz3K7V
+Segment1_EncounterRewardTable : KrcUdaXR
+Segment2_EncounterRewardTable : 4MPqFW6K
+Villain_Kraken_EncounterRewardTable : 3nQh9CqK
+Villain_Raven_EncounterRewardTable : TbL8qvfP
+Villain_Shadow_EncounterRewardTable : IFVMYAuQ
+BloodMerchantRewardTable : nOum4sqc
+KwillingField_RunCurrencyRewardTable : ebXbXenY
+BloodMerchantLootTableData : gzhX6k0I
+Chest_Prologue_Intro : 6cgeqj1Q
+Prologue_Kwill : Dy87edvq
+DEPRECATED_RunQuestRewardsS2 : Ot1KFkhV
+DEPRECATED_RunQuestRewardsS3 : ufgPLSkO
+RunQuestRewards_LootTable : jYPODDOW
+FishingHole : mTWjkBsh
+FishingHole_Seawell2 : Cwp2Q1b7
+Atheneum3__Group1_LootTable : 5RYdrP3s
+Atheneum2__Group_Ink1_LootTable : DKSHNb9r
+WorldFragments2__Group_Ink1_LootTable : aEbrNAYR
+WorldFragments2__Group_Ink2_LootTable : TyzVFyeS
+TreasureChest_Segmentboss : QpJATlsJ
+DefeatMiniboss_LootTable : 44c0SWEU
+InkOrb_Boss : n0RNXEJS
+InkOrb_KeyOnly : 4hVWXXSp
+InkOrb_Segment2Boss : 5PEgzga5
+InkOrb_Small : jkOSCnCp
+PotionsConsumables : y3Wq2qLq
+PotionsConsumables_Starter : bUeSJDdj
+BossTreasureChest_Stage0 : E2YgUgvn
+TreasureChest_Starter : 1N1uc1aB
+ProvingGrounds_EquipmentVendor_Accessory_Epic : cDzK1Fhs
+ProvingGrounds_EquipmentVendor_Accessory_Legendary : OTHLyygr
+ProvingGrounds_EquipmentVendor_Accessory_Rare : LORCGbv4
+ProvingGrounds_EquipmentVendor_Accessory_Uncommon : zLCO5srQ
+ProvingGrounds_EquipmentVendor_Conduit_Epic : jODaMP5l
+ProvingGrounds_EquipmentVendor_Conduit_Legendary : se1XXg7n
+ProvingGrounds_EquipmentVendor_Conduit_Rare : GoEu9AbB
+ProvingGrounds_EquipmentVendor_Inspiration_Epic : ftCwuLN1
+ProvingGrounds_EquipmentVendor_Inspiration_Legendary : flQ9T41D
+ProvingGrounds_EquipmentVendor_Inspiration_Rare : BwmAJBMr
+ProvingGrounds_EquipmentVendor_Usable_Epic : Bqsymk7A
+ProvingGrounds_EquipmentVendor_Usable_Legendary : ngd1unSQ
+ProvingGrounds_EquipmentVendor_Usable_Rare : u6Dft14O
+ProvingGrounds_EquipmentVendor_Weapon_Epic : nrY4norC
+ProvingGrounds_EquipmentVendor_Weapon_Legendary : G619fcoX
+ProvingGrounds_EquipmentVendor_Weapon_Rare : Cla7WsmV
+C05_OB_Inscription_LootTableData : 4dJYcW1H
+S2_Captive__100_Appendage_LootTableData : 7NI5eb77
+S2_Captive__200_Appendage_LootTableData : 880e9PyF
+S2_Captive__300_Appendage_LootTableData : 71nIN5Gd
+S2_Explore__300_Leg_LootTableData : MgyCPvGR
+Season1_010_Scribe_OpalSlab_LootTable : Q2OEBdjT
+BonkUpgrade_Legendary_Mine_LootTable : hLqn3Woq
+LeapingStrike_Legendary_Excavate_LootTable : 3SxBrUJP
+SmashUpgrade_Legendary_Demolish_LootTable : 4IUnc4Og
+C07_SC_Aspect_LootTableData : 46m0SLXa
+C07_SC_Key_LootTableData : DCupbfgX
+Gardener_030_Shears_RewardLootTable : 3KzMWVjV
+VestigeAll_Rare_GoldOnConsume_LootTable : h9F46aAK
+VestigeTraveler_KwillingNet_RunGold_LootTable : TycSw7Nt
 ```
