@@ -1,3 +1,15 @@
+Create a templated project to make setup easier. For that install the templates with
+
+```
+dotnet new install Inkbound.Templates
+```
+
+And create a new project using
+
+```
+dotnet new inkboundplugin -n GUID -D "Plugin Name"
+```
+
 See [[Assembly Publicizing]] for information on that. 
 
 See [[Vestige Template]] for information on how to create new Vestiges by simply using a text file.
