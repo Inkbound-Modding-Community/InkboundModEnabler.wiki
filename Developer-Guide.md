@@ -1,14 +1,20 @@
-Create a templated project to make setup easier. For that install the templates with
+## Creating a Project
+
+1. Use a project template to make setting up easier. For that, install the templates with
 
 ```
 dotnet new install Inkbound.Templates
 ```
 
-And create a new project using
+2. And create a new project using the template with
 
 ```
 dotnet new inkboundplugin -n GUID -D "Plugin Name"
 ```
+
+After that, open the .csproj file in your idea and **build the project twice**. Now the project should work.
+
+## Other
 
 See [[Assembly Publicizing]] for information on that. 
 
