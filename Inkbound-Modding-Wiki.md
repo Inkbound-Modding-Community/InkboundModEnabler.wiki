@@ -3,6 +3,7 @@
 - [Remove Gleam](https://github.com/xADDBx/RemoveGleam/releases): As of writing this, there exists a bug that the quest button will shine occasionally even with all quests completed. This mod fixes that and optionally lets you disable it completely or ignore daily quests for it.
 - [InkboundDamagePlugin](https://github.com/Selliott452/InkboundDamagePlugin) **WIP** overlay that shows damage numbers etc. Currently no release yet. This is the attempt to better integrate [this python executable](https://raw.githubusercontent.com/Selliott452/InkboundDamage/main/dist/InkboundDamage/InkboundDamage.exe) from [this repo](https://github.com/Selliott452/InkboundDamage) into the game.
 - [UnityExplorer for Inkbound](https://github.com/Inkbound-Modding-Community/InkboundModEnabler/releases/tag/UnityExplorer): A mod that helps mod developer by letting them inspect UI, Scene Hierarchy and more. Mod original from Sinai-Dev, ported for Inkbound.
+- [InkboundDebugCheats](https://github.com/Inkbound-Modding-Community/InkboundDebugCheats/releases/): A mod which provides a few cheats which are mostly useful for debugging/testing some stuff.
 
 ## Installing mods
 Download [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/). Unzip it into the `Inkbound\` directory so that the path is something like `Inkbound\BepInEx\...`. Now you can install any other mod by dropping it into `Inkbound\BepInEx\plugins`
