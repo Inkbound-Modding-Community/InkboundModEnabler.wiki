@@ -4,6 +4,7 @@
 - [InkboundDamagePlugin](https://github.com/Selliott452/InkboundDamagePlugin) **WIP** overlay that shows damage numbers etc. Currently no release yet. This is the attempt to better integrate [this python executable](https://raw.githubusercontent.com/Selliott452/InkboundDamage/main/dist/InkboundDamage/InkboundDamage.exe) from [this repo](https://github.com/Selliott452/InkboundDamage) into the game.
 - [UnityExplorer for Inkbound](https://github.com/Inkbound-Modding-Community/UnityExplorer/releases/tag/v1.0.0): A mod that helps mod developer by letting them inspect UI, Scene Hierarchy and more. Mod original from Sinai-Dev, ported for Inkbound.
 - [InkboundDebugCheats](https://github.com/Inkbound-Modding-Community/InkboundDebugCheats/releases/): A mod which provides a few cheats which are mostly useful for debugging/testing some stuff.
+- [InkyBubbleTweaks](https://github.com/Inkbound-Modding-Community/InkyBubbleTweaks/releases): Quality-of-life/UI improvements 
 
 ## Installing mods
 Download [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/). Unzip it into the `Inkbound\` directory so that the path is something like `Inkbound\BepInEx\...`. Now you can install any other mod by dropping it into `Inkbound\BepInEx\plugins`
