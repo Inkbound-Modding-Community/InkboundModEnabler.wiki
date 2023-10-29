@@ -1,18 +1,12 @@
 ## Creating a Project
 
-1. Use a project template to make setting up easier. For that, install the templates with
+1. Install InkboundModEnabler for the game
+2. Open cmd in directory which should contain project directory
+3. `dotnet new --install Inkbound.Templates`
+4. `dotnet new inkboundplugin -n PluginIdentifier -D "Plugin Name"`
+5.  Build resulting project twice
 
-```
-dotnet new install Inkbound.Templates
-```
-
-2. And create a new project using the template with
-
-```
-dotnet new inkboundplugin -n GUID -D "Plugin Name"
-```
-
-After that, open the .csproj file in your idea and **build the project twice**. Now the project should work.
+PluginIdentifier should be unique. It's the name of the Assembly and the name of the created directory. Example is `Author.MyTestMod`
 
 ## Other
 
