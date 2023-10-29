@@ -1,11 +1,10 @@
 ## List of known Mods
 - [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/): BepInEx modloader adjusted with the InkboundModEnabler. **Currently pretty much necessary to use any mods.** Now also offers Force Offline functionality.
 - [Remove Gleam](https://github.com/xADDBx/RemoveGleam/releases): As of writing this, there exists a bug that the quest button will shine occasionally even with all quests completed. This mod fixes that and optionally lets you disable it completely or ignore daily quests for it.
-- [InkyBubbleTweaks](https://github.com/Inkbound-Modding-Community/InkyBubbleTweaks/releases): A mod which will (probably) have some UI tweaks in the future. Currently, it adds a new tab besides Milestones which shows all the season rewards from level 1 to 200.
 - [InkboundDamagePlugin](https://github.com/Selliott452/InkboundDamagePlugin) **WIP** overlay that shows damage numbers etc. Currently no release yet. This is the attempt to better integrate [this python executable](https://raw.githubusercontent.com/Selliott452/InkboundDamage/main/dist/InkboundDamage/InkboundDamage.exe) from [this repo](https://github.com/Selliott452/InkboundDamage) into the game.
 - [UnityExplorer for Inkbound](https://github.com/Inkbound-Modding-Community/UnityExplorer/releases/tag/v1.0.0): A mod that helps mod developer by letting them inspect UI, Scene Hierarchy and more. Mod original from Sinai-Dev, ported for Inkbound.
 - [InkboundDebugCheats](https://github.com/Inkbound-Modding-Community/InkboundDebugCheats/releases/): A mod which provides a few cheats which are mostly useful for debugging/testing some stuff.
-- [InkyBubbleTweaks](https://github.com/Inkbound-Modding-Community/InkyBubbleTweaks/releases): Quality-of-life/UI improvements 
+- [InkyBubbleTweaks](https://github.com/Inkbound-Modding-Community/InkyBubbleTweaks/releases): Quality-of-life/UI improvements. Currently, adds a tab besides Milestones which shows all the season rewards from level 1 to 200.
 
 ## Installing mods
 Download [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/). Unzip it into the `Inkbound\` directory so that the path is something like `Inkbound\BepInEx\...`. Now you can install any other mod by dropping it into `Inkbound\BepInEx\plugins`
