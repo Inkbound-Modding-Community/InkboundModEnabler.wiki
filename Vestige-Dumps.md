@@ -1,4 +1,4 @@
-This page contains a dump of existing LootTableDatas, LootListDatas and EquipmentDatas (as of Early Access Patch 0.2.8) which can be used to modify existing loot tables and or Vestiges. See [this dump](https://pastebin.com/raw/E0Lb59X9) for more detailed stuff (like what each LootList and LootTable contains). Additionally.
+This page contains a dump of existing LootTableDatas, LootListDatas, StatusEffectDatas, StatDatas, VestigeSetDatas and EquipmentDatas (as of Early Access Patch 0.3.0) which can be used to modify existing loot tables and or Vestiges. See [this dump](https://pastebin.com/raw/E0Lb59X9) for more detailed stuff (like what each LootList and LootTable contains; based on Early Access Patch 0.2.8). Additionally.
 
 ## EquipmentData
 A class representing Vestiges. The exact members are probably worth studying. As an example, the following code snippet would change the rarity of Outlawed Works to common and change its Magic Power bonus to 420. [Image](https://cdn.discordapp.com/attachments/1158478093984481410/1159613074588844122/image.png?ex=6531a8d5&is=651f33d5&hm=72ff2d821956f74d4e7f5e9e704adef5563242343c28b127eac22e1dbd13b2c9&)
