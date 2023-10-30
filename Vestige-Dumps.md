@@ -3,10 +3,9 @@ This page contains a dump of existing LootTableDatas, LootListDatas and Equipmen
 ## EquipmentData
 A class representing Vestiges. The exact members are probably worth studying. As an example, the following code snippet would change the rarity of Outlawed Works to common and change its Magic Power bonus to 420. [Image](https://cdn.discordapp.com/attachments/1158478093984481410/1159613074588844122/image.png?ex=6531a8d5&is=651f33d5&hm=72ff2d821956f74d4e7f5e9e704adef5563242343c28b127eac22e1dbd13b2c9&)
 ```
-if (equipmentData?.Name == "Outlawed Works") {
-    equipmentData.statEntries.statEntries.First(s => s.StatData.Name == "Magic Power").entryValue = 420;
-    equipmentData.rarity = RarityType.Common;
-}
+var equipementData = VestigeUtils.getEquipmentDataByDisplayName("Outlawed Works");
+equipmentData.statEntries.statEntries.First(s => s.StatData.Name == "Magic Power").entryValue = 420;
+equipmentData.rarity = RarityType.Common;
 ```
 
 Beware that this list also contains Vestiges not used in the game! For a list of all Vestiges that are actually used, see the AllVestigeList LootListData. The dump is formatted in `DisplayName : GUID : UniqueName`. `@` means that the value was null.
