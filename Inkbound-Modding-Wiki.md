@@ -5,6 +5,7 @@
 - [UnityExplorer for Inkbound](https://github.com/Inkbound-Modding-Community/UnityExplorer/releases/tag/v1.0.0): A mod that helps mod developer by letting them inspect UI, Scene Hierarchy and more. Mod original from Sinai-Dev, modified for Inkbound.
 - [InkboundDebugCheats](https://github.com/Inkbound-Modding-Community/InkboundDebugCheats/releases/): A mod which provides a few cheats which are mostly useful for debugging/testing some stuff.
 - [InkyBubbleTweaks](https://github.com/Inkbound-Modding-Community/InkyBubbleTweaks/releases): Quality-of-life/UI improvements. Currently, adds a tab besides Milestones which shows all the season rewards from level 1 to 200.
+- [Projected Damage](https://github.com/Ergoglobe/Projected-Damage/releases): Add a display near the enemy health bars that shows the exact amount of damage that is lost.
 
 ## Installing mods
 Download [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/). Unzip it into the `Inkbound\` directory so that the path is something like `Inkbound\BepInEx\...`. Now you can install any other mod by dropping it into `Inkbound\BepInEx\plugins`
