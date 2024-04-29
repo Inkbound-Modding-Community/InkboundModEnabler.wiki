@@ -1,10 +1,10 @@
 ## List of known Mods
-- [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/): ***Currently pretty much necessary to use any mods.*** BepInEx modloader adjusted with the InkboundModEnabler. Now also offers Force Offline functionality.
-- [InkboundDamagePlugin](https://github.com/Selliott452/InkboundDamagePlugin) **WIP** overlay that shows damage numbers etc. Currently no release yet. This is the attempt to better integrate [this python executable](https://raw.githubusercontent.com/Selliott452/InkboundDamage/main/dist/InkboundDamage/InkboundDamage.exe) from [this repo](https://github.com/Selliott452/InkboundDamage) into the game.
-- [UnityExplorer for Inkbound](https://github.com/Inkbound-Modding-Community/UnityExplorer/releases/tag/v1.0.0): A mod that helps mod developer by letting them inspect UI, Scene Hierarchy and more. Mod original from Sinai-Dev, modified for Inkbound.
-- [InkboundDebugCheats](https://github.com/Inkbound-Modding-Community/InkboundDebugCheats/releases/): A mod which provides a few cheats which are mostly useful for debugging/testing some stuff.
+- [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/): ***Currently pretty much necessary to use any mods.*** BepInEx modloader adjusted with the InkboundModEnabler. Now also offers Force Offline functionality.InkboundDamage/InkboundDamage.exe) from [this repo](https://github.com/Selliott452/InkboundDamage) into the game.
 - [InkyBubbleTweaks](https://github.com/Inkbound-Modding-Community/InkyBubbleTweaks/releases): Quality-of-life/UI improvements. Currently, adds a tab besides Milestones which shows all the season rewards from level 1 to 200.
+- [InkboundDebugCheats](https://github.com/Inkbound-Modding-Community/InkboundDebugCheats/releases/): A mod which provides a few cheats which are mostly useful for debugging/testing some stuff.
+- [UnityExplorer for Inkbound](https://github.com/Inkbound-Modding-Community/UnityExplorer/releases/tag/v1.0.0): A mod that helps mod developer by letting them inspect UI, Scene Hierarchy and more. Mod original from Sinai-Dev, modified for Inkbound.
 - [Projected Damage](https://github.com/Ergoglobe/Projected-Damage/releases): Add a display near the enemy health bars that shows the exact amount of damage that is lost.
+- [InkboundDamagePlugin](https://github.com/Selliott452/InkboundDamagePlugin) **WIP** overlay that shows damage numbers etc. Currently no release yet. This is the attempt to better integrate [this python executable](https://raw.githubusercontent.com/Selliott452/InkboundDamage/main/dist/
 
 ## Installing mods
 Download [BepInEx for Inkbound](https://github.com/xADDBx/InkboundModEnabler/releases/). Unzip it into the `Inkbound\` directory so that the path is something like `Inkbound\BepInEx\...`. Now you can install any other mod by dropping it into `Inkbound\BepInEx\plugins`
